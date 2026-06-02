@@ -722,7 +722,6 @@ button {
 
 
 .inp {
-
     align-items: center;
     justify-content: center;
     position: fixed;
@@ -733,8 +732,6 @@ button {
     width: 300px;
     border-radius: 0px 0px 20px 20px;
     z-index: 2;
-
-
 }
 
 #inp1 {

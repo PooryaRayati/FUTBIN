@@ -1,0 +1,43 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="60" x2="430" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+
+    <linearGradient id="green" x1="120" y1="100" x2="390" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7CFF6B"/>
+      <stop offset="1" stop-color="#16C75F"/>
+    </linearGradient>
+
+    <linearGradient id="green2" x1="180" y1="120" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A3FF8F"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+
+    <filter id="shadow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- shield -->
+  <path d="M256 42L409 102V245C409 351 338 430 256 470C174 430 103 351 103 245V102L256 42Z" fill="url(#bg)" filter="url(#shadow)"/>
+  <path d="M256 63L391 116V245C391 340 329 409 256 448C183 409 121 340 121 245V116L256 63Z" stroke="#1F2937" stroke-width="8"/>
+  <path d="M256 74L378 122V242C378 329 321 392 256 429C191 392 134 329 134 242V122L256 74Z" stroke="#22C55E" stroke-width="8" opacity="0.9"/>
+
+  <!-- accent slash -->
+  <path d="M365 120L178 402" stroke="#7CFF6B" stroke-width="18" stroke-linecap="round" opacity="0.08"/>
+
+  <!-- F -->
+  <path d="M157 142C157 133 164 126 173 126H314C326 126 336 136 336 148C336 160 326 170 314 170H204V218H287C299 218 309 228 309 240C309 252 299 262 287 262H204V358C204 371 194 381 181 381C168 381 157 371 157 358V142Z" fill="url(#green)"/>
+
+  <!-- P stem -->
+  <path d="M235 142C235 133 242 126 251 126H305C380 126 427 169 427 233C427 298 380 341 305 341H282V358C282 371 272 381 259 381C246 381 235 371 235 358V142Z" fill="white"/>
+
+  <!-- P bowl -->
+  <path d="M282 171V296H304C348 296 379 274 379 233C379 193 348 171 304 171H282Z" fill="url(#green2)"/>
+
+  <!-- football line details -->
+  <path d="M162 102C199 85 227 79 256 79C285 79 313 85 350 102" stroke="#94A3B8" stroke-width="5" opacity="0.35" stroke-linecap="round"/>
+  <path d="M160 403C194 425 225 437 256 437C287 437 318 425 352 403" stroke="#94A3B8" stroke-width="5" opacity="0.25" stroke-linecap="round"/>
+</svg>

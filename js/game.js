@@ -19,7 +19,7 @@ const name3inp = document.querySelector("#name3inp")
 const name4inp = document.querySelector("#name4inp")
 const nameBoxes = document.querySelector("#nemecont")
 
-ii=-100
+ii=-200
 
 
 setInterval(() => {
