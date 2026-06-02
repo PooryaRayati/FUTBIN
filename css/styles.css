@@ -91,6 +91,7 @@ button {
     align-items: center;
     justify-content: space-around;
     gap: 30px;
+    
 }
 
 .box-Palyer {
@@ -635,6 +636,10 @@ button {
     position: absolute;
     top: 30px;
     right: 20px;
+    width: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border: #ffffff solid 3px;
     border-radius: 35px;
     padding: 10px 20px 10px 20px;

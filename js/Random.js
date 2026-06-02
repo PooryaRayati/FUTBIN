@@ -1,15 +1,14 @@
 const body = document.querySelector("#body")
 let mark = document.querySelector("#click_sound")
-let music1 = document.querySelector("#music1")
-let music2 = document.querySelector("#music2")
-let music3 = document.querySelector("#music3")
-let music4 = document.querySelector("#music4")
-let music5 = document.querySelector("#music5")
-let music6 = document.querySelector("#music6")
-let next = document.querySelector("#next")
-let prev = document.querySelector("#prev")
-let mute = document.querySelector(".mute")
+const musicElements = Array.from(document.querySelectorAll('audio[id^="music"]'));
+let currentIndex = 0;
+let isMuted = false;
+const nextBtn = document.querySelector("#next");
+const prevBtn = document.querySelector("#prev");
+const muteBtn = document.querySelector(".mute");
+const mute_sp = document.querySelector("#mute_sp");
 let saveToPDF = document.querySelector(".change_PDF")
+let save_teamsheet = []
 let i1 = 0
 let i2 = 0
 let i3 = 0
@@ -32,133 +31,67 @@ let k = 0
 
 
 
+function playMusic(index) {
+    // ابتدا تمام آهنگ‌ها را متوقف کن تا تداخلی پیش نیاید
+    musicElements.forEach(m => {
+        m.pause();
+        m.currentTime = 0;
+    });
 
-
-
-music1.play()
-mute.addEventListener("click", () => {
-    if (M === 0) {
-        music1.pause()
-        music2.pause()
-        music3.pause()
-        music4.pause()
-        music5.pause()
-        music6.pause()
-        mute.style.backgroundColor = "#ffffff"
-        mute.style.color = "#202020"
-        M++
-    } else if (M === 1) {
-        M = 0
-        mute.style.backgroundColor = "#ffffff00"
-        mute.style.color = "#ffffff"
+    // تنظیم ایندکس (برای جلوگیری از خطا وقتی از اول یا آخر می‌رویم)
+    if (index < 0) {
+        currentIndex = musicElements.length - 1;
+    } else if (index >= musicElements.length) {
+        currentIndex = 0;
+    } else {
+        currentIndex = index;
     }
 
-})
+    // پخش آهنگ انتخاب شده
+    musicElements[currentIndex].play().catch(error => {
+        console.log("پخش خودکار توسط مرورگر مسدود شد. کاربر باید ابتدا با سایت تعامل داشته باشد.");
+    });
+}
 
-next.addEventListener("click", () => {
-    if (j === 0) {
-        music1.pause()
-        music2.play()
-        music6.pause()
-        music3.pause()
-        music4.pause()
-        music5.pause()
-        j++
-    } else if (j === 1) {
-        music1.pause()
-        music3.play()
-        music6.pause()
-        music2.pause()
-        music4.pause()
-        music5.pause()
-        j++
-    } else if (j === 2) {
-        music1.pause()
-        music4.play()
-        music6.pause()
-        music3.pause()
-        music2.pause()
-        music5.pause()
-        j++
-    } else if (j === 3) {
-        music1.pause()
-        music5.play()
-        music6.pause()
-        music3.pause()
-        music4.pause()
-        music2.pause()
-        j++
-    } else if (j === 4) {
-        music1.pause()
-        music6.play()
-        music2.pause()
-        music3.pause()
-        music4.pause()
-        music5.pause()
-        j++
-    } else if (j === 5) {
-        music2.pause()
-        music1.play()
-        music6.pause()
-        music3.pause()
-        music4.pause()
-        music5.pause()
-        j = 0
+// ۲. پخش رندوم در شروع سایت
+function playRandom() {
+    currentIndex = Math.floor(Math.random() * musicElements.length);
+    playMusic(currentIndex);
+}
+
+// ۳. رویداد تمام شدن آهنگ (اتوماتیک رفتن به بعدی)
+musicElements.forEach((music, index) => {
+    music.addEventListener('ended', () => {
+        playMusic(currentIndex + 1);
+    });
+});
+
+// ۴. دکمه Next
+nextBtn.addEventListener("click", () => {
+    playMusic(currentIndex + 1);
+});
+
+// ۵. دکمه Prev
+prevBtn.addEventListener("click", () => {
+    playMusic(currentIndex - 1);
+});
+
+// ۶. دکمه Mute (استاپ کردن)
+muteBtn.addEventListener("click", () => {
+    if (!isMuted) {
+        musicElements[currentIndex].pause();
+        isMuted = true;
+        mute_sp.textContent = "Play"
+
+    } else {
+        musicElements[currentIndex].play();
+        isMuted = false;
+        mute_sp.textContent = "Mute"
     }
-})
+});
 
-prev.addEventListener("click", () => {
-    if (k === 0) {
-        music2.pause()
-        music1.play()
-        music6.pause()
-        music3.pause()
-        music4.pause()
-        music5.pause()
-        k++
-    } else if (k === 1) {
-        music3.pause()
-        music2.play()
-        music1.pause()
-        music6.pause()
-        music4.pause()
-        music5.pause()
-        k++
-    } else if (k === 2) {
-        music4.pause()
-        music3.play()
-        music1.pause()
-        music2.pause()
-        music6.pause()
-        music5.pause()
-        k++
-    } else if (k === 3) {
-        music6.pause()
-        music4.play()
-        music1.pause()
-        music2.pause()
-        music3.pause()
-        music5.pause()
-        k++
-    } else if (k === 4) {
-        music6.pause()
-        music5.play()
-        music1.pause()
-        music2.pause()
-        music3.pause()
-        music4.pause()
-
-        k++
-    } else if (k === 5) {
-        music6.play()
-        music1.pause()
-        music2.pause()
-        music3.pause()
-        music4.pause()
-        music5.pause()
-        k = 0
-    }
-})
+// اجرای اولیه: پخش رندوم
+playRandom();
 
 
 
@@ -187,36 +120,36 @@ let player1 = ""
 let player2 = ""
 let player3 = ""
 let player4 = ""
-let playerLst = [1,2,3,4]
+let playerLst = [1, 2, 3, 4]
 
 if (players == 2) {
-    console.log(Math.floor(Math.random() * players ))
-    let random_P = Math.floor(Math.random() * players )
-    let random_P2 = Math.floor(Math.random() * (players-1) )
+    console.log(Math.floor(Math.random() * players))
+    let random_P = Math.floor(Math.random() * players)
+    let random_P2 = Math.floor(Math.random() * (players - 1))
 
     player1 = localStorage.getItem(`player${playerLst[random_P]}`)
-    playerLst.splice(random_P,1)
+    playerLst.splice(random_P, 1)
     player2 = localStorage.getItem(`player${playerLst[random_P2]}`)
 } else if (players == 3) {
-    let random_P = Math.floor(Math.random() * players )
-    let random_P2 = Math.floor(Math.random() * (players-1) )
-    let random_P3 = Math.floor(Math.random() * (players-2) )
+    let random_P = Math.floor(Math.random() * players)
+    let random_P2 = Math.floor(Math.random() * (players - 1))
+    let random_P3 = Math.floor(Math.random() * (players - 2))
     player1 = localStorage.getItem(`player${playerLst[random_P]}`)
-    playerLst.splice(random_P,1)
+    playerLst.splice(random_P, 1)
     player2 = localStorage.getItem(`player${playerLst[random_P2]}`)
-    playerLst.splice(random_P2,1)
+    playerLst.splice(random_P2, 1)
     player3 = localStorage.getItem(`player${playerLst[random_P3]}`)
 } else if (players == 4) {
-    let random_P = Math.floor(Math.random() * players )
-    let random_P2 = Math.floor(Math.random() * (players-1) )
-    let random_P3 = Math.floor(Math.random() * (players-2) )
-    let random_P4 = Math.floor(Math.random() * (players-3) )
+    let random_P = Math.floor(Math.random() * players)
+    let random_P2 = Math.floor(Math.random() * (players - 1))
+    let random_P3 = Math.floor(Math.random() * (players - 2))
+    let random_P4 = Math.floor(Math.random() * (players - 3))
     player1 = localStorage.getItem(`player${playerLst[random_P]}`)
-    playerLst.splice(random_P,1)
+    playerLst.splice(random_P, 1)
     player2 = localStorage.getItem(`player${playerLst[random_P2]}`)
-    playerLst.splice(random_P2,1)
+    playerLst.splice(random_P2, 1)
     player3 = localStorage.getItem(`player${playerLst[random_P3]}`)
-    playerLst.splice(random_P3,1)
+    playerLst.splice(random_P3, 1)
     player4 = localStorage.getItem(`player${playerLst[random_P4]}`)
 }
 
@@ -528,13 +461,13 @@ for (let i = 0; i < players; i++) {
     HEAD.style.backgroundImage = `url(../images/${LogoT[n]}.jpg)`
     LogoT.splice(n, 1)
     const h1H = document.createElement("h1")
-    if (i==0){
+    if (i == 0) {
         h1H.textContent = player1
-    }else if (i==1){
+    } else if (i == 1) {
         h1H.textContent = player2
-    }else if (i==2){
+    } else if (i == 2) {
         h1H.textContent = player3
-    }else if (i==3){
+    } else if (i == 3) {
         h1H.textContent = player4
     }
     const LW = document.createElement("div")
@@ -706,6 +639,7 @@ for (let i = 0; i < players; i++) {
             }
             random1.addEventListener("click", () => {
                 CF.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                save_teamsheet.push(click_1)
                 bg_random.style.display = "none"
                 random1.style.display = "none"
                 random2.style.display = "none"
@@ -715,6 +649,7 @@ for (let i = 0; i < players; i++) {
             })
             random2.addEventListener("click", () => {
                 CF.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                save_teamsheet.push(click_2)
                 bg_random.style.display = "none"
                 random1.style.display = "none"
                 random2.style.display = "none"
@@ -725,6 +660,8 @@ for (let i = 0; i < players; i++) {
             })
             random3.addEventListener("click", () => {
                 CF.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                save_teamsheet.push(click_3)
+                console.log(save_teamsheet)
                 bg_random.style.display = "none"
                 random1.style.display = "none"
                 random2.style.display = "none"
