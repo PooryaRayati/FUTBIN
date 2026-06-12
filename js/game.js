@@ -18,6 +18,9 @@ const name2inp = document.querySelector("#name2inp")
 const name3inp = document.querySelector("#name3inp")
 const name4inp = document.querySelector("#name4inp")
 const nameBoxes = document.querySelector("#nemecont")
+const notif_btn = document.querySelector("#notif_btn")
+const notification = document.querySelector(".notification")
+
 
 ii=-150
 
@@ -184,4 +187,16 @@ submit.addEventListener("click", () => {
 
 })
 
+
+
+notif_btn.addEventListener("click",()=>{
+    notification.style.display = notification.style.display=="none" ? "block" : "none"
+    
+})
+
+document.addEventListener('click', (e) => {
+    if (!notification.contains(e.target) && !notif_btn.contains(e.target)) {
+        notification.style.display = 'none';
+    }
+});
 

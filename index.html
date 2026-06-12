@@ -12,6 +12,84 @@
 </head>
 
 <body>
+    <header>
+        <div class="header">
+            <div class="headerR">
+                <button class="btn_head" id="menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1.4em" height="1.4em" viewBox="0 0 24 24">
+                        <path d="M0 0h24v24H0z" fill="none" />
+                        <path fill="currentColor" d="M3 4h18v2H3zm0 7h12v2H3zm0 7h18v2H3z" />
+                    </svg>
+                </button>
+                <button class="Btn"></button>
+                <a href="./pages/Login.html">
+                    <button class="btn_head" id="window_btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1.4em" height="1.4em" viewBox="0 0 24 24">
+                            <path d="M0 0h24v24H0z" fill="none" />
+                            <path fill="currentColor"
+                                d="M11 5.4A1.4 1.4 0 0 1 12.4 4h6.2A1.4 1.4 0 0 1 20 5.4v13.2a1.4 1.4 0 0 1-1.4 1.4h-6.2a1.4 1.4 0 0 1-1.4-1.4V16a1 1 0 1 0-2 0v2.6a3.4 3.4 0 0 0 3.4 3.4h6.2a3.4 3.4 0 0 0 3.4-3.4V5.4A3.4 3.4 0 0 0 18.6 2h-6.2A3.4 3.4 0 0 0 9 5.4V8a1 1 0 1 0 2 0z" />
+                            <path fill="currentColor"
+                                d="M13.293 8.293a1 1 0 0 1 1.414 0l3 3a1 1 0 0 1 0 1.414l-3 3a1 1 0 0 1-1.414-1.414L14.586 13H3a1 1 0 1 1 0-2h11.586l-1.293-1.293a1 1 0 0 1 0-1.414" />
+                        </svg>
+                    </button>
+                </a>
+                <button class="btn_head" id="notif_btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1.4em" height="1.4em" viewBox="0 0 24 24">
+                        <path d="M0 0h24v24H0z" fill="none" />
+                        <g fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path
+                                d="M2 12c0-3.771 0-5.657 1.172-6.828S6.229 4 10 4h4c3.771 0 5.657 0 6.828 1.172S22 8.229 22 12s0 5.657-1.172 6.828S17.771 20 14 20h-4c-3.771 0-5.657 0-6.828-1.172S2 15.771 2 12Z" />
+                            <path stroke-linecap="round"
+                                d="m6 8l2.159 1.8c1.837 1.53 2.755 2.295 3.841 2.295s2.005-.765 3.841-2.296L18 8" />
+                        </g>
+                    </svg>
+                    <div class="notification" style="display: none;">
+                        <p>You can search icons using search form above or browse by icon set below.</p>
+                        <svg class="notifArrow" xmlns="http://www.w3.org/2000/svg" width="2em" height="2em"
+                            viewBox="0 0 16 16">
+                            <path d="M0 0h16v16H0z" fill="none" />
+                            <path fill="currentColor" fill-rule="evenodd" d="M.16 11.92h15.68L8 4.08z"
+                                clip-rule="evenodd" />
+                        </svg>
+
+                    </div>
+                    <div class="redNotif"></div>
+                </button>
+                <button class="btn_head" id="window_btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1.4em" height="1.4em" viewBox="0 0 24 24">
+                        <path d="M0 0h24v24H0z" fill="none" />
+                        <path fill="currentColor"
+                            d="M18 10c0-4.41-3.59-8-8-8s-8 3.59-8 8s3.59 8 8 8c1.85 0 3.54-.63 4.9-1.69l5.1 5.1L21.41 20l-5.1-5.1A8 8 0 0 0 18 10M4 10c0-3.31 2.69-6 6-6s6 2.69 6 6s-2.69 6-6 6s-6-2.69-6-6" />
+                    </svg>
+                </button>
+            </div>
+            <div class="headerC">
+                <div class="smartbox3" id="window_btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+                        <path d="M0 0h24v24H0z" fill="none" />
+                        <path fill="currentColor" fill-rule="evenodd"
+                            d="M4.293 7.793a1 1 0 0 1 1.414 0L12 14.086l6.293-6.293a1 1 0 1 1 1.414 1.414L13.414 15.5a2 2 0 0 1-2.828 0L4.293 9.207a1 1 0 0 1 0-1.414"
+                            clip-rule="evenodd" />
+                    </svg>
+                    <p>Menu</p>
+
+                </div>
+                <div class="smartbox2">
+                    <p>Updated Cards</p>
+                </div>
+                <a href="./pages/PlayerCards.html">
+                    <div class="smartbox1">
+                        <p>Player Cards</p>
+                    </div>
+                </a>
+            </div>
+            <div class="headerL">
+                <h3>Football <b>Pixel</b></h3>
+                <img id="logoicon" src="./file/title_icon.svg" alt="" style="width: 60px;">
+            </div>
+        </div>
+    </header>
+    <br><br>
     <img src="./file/icon.svg" alt="" style="width: 385px;">
 
     <div class="loading">
@@ -67,7 +145,7 @@
                 </div>
             </div>
         </div>
-        
+
     </div>
     <br>
     <div class="sub">
@@ -77,7 +155,9 @@
     </div>
     <br>
     <br><br><br>
-    <div class="creator"><h4>Created By PooryaRayati</h4></div>
+    <div class="creator">
+        <h4>Created By PooryaRayati</h4>
+    </div>
 
     <audio id="adiuo" src="./music/stadum fans cheering.mp3" preload="auto"></audio>
     <script src="./js/game.js"></script>
