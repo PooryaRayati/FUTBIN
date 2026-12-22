@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="En">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/PlayerCards.css">
+  <link rel="stylesheet" href="../css/risponsive.css">
+  <link rel="icon" href="../file/title_icon.svg" type="image/png">
+  <title>Football Pixel/PlayerCards</title>
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+</head>
+
+<body id="body">
+
+  <!-- <div class="radar">
+        <canvas id="myRadarChart"></canvas>
+    </div> -->
+  <br>
+  <br>
+  <div class="Show_Player_Data">
+    <div class="topBox">
+      <div class="left_top">
+        <div class="Player_icon">
+          <img src="../images/PlayersFC26/Messi.png" alt="" width="100px">
+        </div>
+        <div class="overal">
+          <div><b style="font-size: 12px;">OVR</b></div>
+          <span style="font-size: 25px;">86</span>
+        </div>
+      </div>
+      <div class="center_top">
+        <div class="center_top_top">
+          <h2>LIONEL <b>MESSI</b></h2>
+        </div>
+        <div class="center_top_center">
+          <div class="org_post"><b>RW</b></div>
+          <div class="otr_post"><b>RM</b></div>
+          <div class="otr_post"><b>CAM</b></div>
+          <div class="otr_post"><b>ST</b></div>
+        </div>
+        <div class="center_top_bottom">
+          <img style="width: 20px;" src="../images/team/InterMiami.svg.png" alt="">
+          <p>Inter Miami CF</p>
+          <hr>
+          <img style="width: 20px;" src="../images/country/Argantin.png" alt="">
+          <p>Argantina</p>
+        </div>
+      </div>
+      <div class="radar">
+        <canvas id="messiChart" width="50" height="50"></canvas>
+      </div>
+    </div>
+    <div class="ovr_box">
+      <div class="ovr_box_body">
+        <div class="small_box_head"><h3>Pace</h3><b>86</b></div>
+        <div class="small_box">
+          <div class="name_ovr"><span>Acceleration</span><p>78</p></div>
+          <input class="inp_rng" value="20" type="range" min="0" max="100" disabled>
+        </div>
+        <div class="small_box">
+          <div class="name_ovr"><span>Sprint Speed</span><p>78</p></div>
+          <input class="inp_rng" type="range" min="0" max="100">
+        </div>
+      </div>
+      <div class="ovr_box_body">
+        <div class="small_box_head"><h3>Pace</h3><b>86</b></div>
+        <div class="small_box">
+          <div class="name_ovr"><span>Acceleration</span><p>78</p></div>
+          <input class="inp_rng" type="range" min="0" max="100">
+        </div>
+        <div class="small_box">
+          <div class="name_ovr"><span>Sprint Speed</span><p>78</p></div>
+          <input class="inp_rng" type="range" min="0" max="100">
+        </div>
+      </div>
+      <div class="ovr_box_body">
+        <div class="small_box_head"><h3>Pace</h3><b>86</b></div>
+        <div class="small_box">
+          <div class="name_ovr"><span>Acceleration</span><p>78</p></div>
+          <input class="inp_rng" type="range" min="0" max="100">
+        </div>
+        <div class="small_box">
+          <div class="name_ovr"><span>Sprint Speed</span><p>78</p></div>
+          <input class="inp_rng" type="range" min="0" max="100">
+        </div>
+      </div>
+      <div class="ovr_box_body">
+        <div class="small_box_head"><h3>Pace</h3><b>86</b></div>
+        <div class="small_box">
+          <div class="name_ovr"><span>Acceleration</span><p>78</p></div>
+          <input class="inp_rng" type="range" min="0" max="100">
+        </div>
+        <div class="small_box">
+          <div class="name_ovr"><span>Sprint Speed</span><p>78</p></div>
+          <input class="inp_rng" type="range" min="0" max="100">
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../js/PlayerCards.js"></script>
+</body>
+
+</html>
+
+
+<!-- <!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexCharts Custom Angle RadialBar</title>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f5f7fb;
+            margin: 0;
+        }
+        #chart {
+            width: 450px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="chart"></div>
+
+    <script>
+        // تنظیمات نمودار بر اساس نمونه سایت ApexCharts
+        var options = {
+          series: [76, 67, 61, 90], // مقادیر به درصد (به ترتیب از لایه بیرونی به داخلی)
+          chart: {
+            height: 390,
+            type: 'radialBar',
+          },
+          plotOptions: {
+            radialBar: {
+              offsetY: 0,
+              startAngle: 0,    // زاویه شروع نمودار
+              endAngle: 270,   // زاویه پایان (برای ایجاد حالت ناقص یا سفارشی)
+              hollow: {
+                margin: 5,
+                size: '30%',   // اندازه فضای خالی مرکز نمودار
+                background: 'transparent',
+                image: undefined,
+              },
+              dataLabels: {
+                name: {
+                  show: false, // نام اصلی نمودار در مرکز نشان داده نشود
+                },
+                value: {
+                  show: false, // مقدار عددی در مرکز نشان داده نشود
+                }
+              },
+              barLabels: {
+                enabled: true,
+                useSeriesColors: true,
+                offsetX: -10,
+                offsetY: 0,
+                formatter: function(seriesName, opts) {
+                  // ترکیب نام و مقدار برای نمایش در کنار خطوط
+                  return seriesName + ":  " + opts.w.globals.series[opts.seriesIndex]
+                },
+              },
+            }
+          },
+          // رنگ‌های هر لایه (مطابق با تصویر شما)
+          colors: ['#1ab7ea', '#0084ff', '#39539e', '#0077b5'],
+          labels: ['Vimeo', 'Messenger', 'Facebook', 'LinkedIn'],
+          responsive: [{
+            breakpoint: 480,
+            options: {
+              chart: {
+                height: 330
+              }
+            }
+          }]
+        };
+
+        // رندر کردن نمودار
+        var chart = new ApexCharts(document.querySelector("#chart"), options);
+        chart.render();
+    </script>
+</body>
+</html> -->
