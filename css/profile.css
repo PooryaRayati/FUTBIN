@@ -1,0 +1,17 @@
+body {
+  direction: rtl;
+  padding: 20px;
+  /* font-family: "Vazir"; */
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  background: #01002c;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.head_profile{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}

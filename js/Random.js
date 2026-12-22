@@ -95,24 +95,24 @@ playRandom();
 
 
 
-const CFlst = ["Haaland", "Mbappe", "Ronaldo", "Alvarez", "Cavani", "Felix", "Grizman", "Havertz", "Giroud", "Ibmobille", "Jessus", "Kane", "Lewandowski", "Morata", "Nunes", "Suarez", "Taremi", "Isack", "Benzema", "Jackson", "Osimhen", "Gakpo", "Lukaku", "Icardi", "Aubameyang", "Martinez", "Hojland", "Torres", "Kean", "Abraham", "Jota", "Firmino", "Gyokeresh", "Solanke", "Watkins", "Schik", "Mitrovich", "Turam"]
-const RWlst = ["Kubo", "Asensio", "Sancho", "Yamal", "Rodrygo", "Salah", "Messi", "Foden", "Dybala", "Dembele", "Chiesa", "Malcom", "Saka", "Genabry", "Olise"]
+const CFlst = ["Haaland", "Mbappe", "Ronaldo", "Alvarez", "Cavani", "Felix", "Grizman", "Havertz", "Giroud", "Ibmobille", "Jessus", "Kane", "Lewandowski", "Morata", "Nunes", "Suarez", "Taremi", "Isack", "Benzema", "Jackson", "Osimhen", "Gakpo", "Lukaku", "Icardi", "Aubameyang", "Martinez", "Hojland", "Torres", "Kean", "Abraham", "Jota", "Firmino", "Gyokeresh", "Solanke", "Watkins", "Schik", "Mitrovich", "Turam","Ekitike"]
+const RWlst = ["Kubo", "Asensio", "Sancho", "Yamal", "Rodrygo", "Salah", "Messi", "Foden", "Dybala", "Dembele", "Chiesa", "Malcom", "Saka", "Genabry", "Olise","Cherki","Doue"]
 
-const LWlst = ["Coman", "Doku", "Fati", "Grilish", "LDias", "Leao", "Martinelli", "Neymar", "Nico", "Pulisic", "Raphiniha", "Rashford", "Saviniho", "Sane", "Son", "Vini", "Kvartskhelia", "Mane"]
+const LWlst = ["Coman", "Doku", "Fati", "Grilish", "LDias", "Leao", "Martinelli", "Neymar", "Nico", "Pulisic", "Raphiniha", "Rashford", "Saviniho", "Sane", "Son", "Vini", "Kvartskhelia", "Mane","Gordon"]
 
-const CMlst = ["Barella", "BFernandes", "Brahim", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer", "Pedri", "Pellegrini", "Rice", "Rodri", "Silva", "Tchouameni", "Valverde", "Vidal", "zaire", "Zielinski", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Erikson", "Kesseye", "Vitiniha", "Soboslize", "Maddison", "Goretga", "Wirtz", "Xhaka", "Kante", "RobenNeves", "Sovic"]
+const CMlst = ["Barella", "BFernandes", "Brahim", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer", "Pedri", "Pellegrini", "Rice", "Rodri", "Silva", "Tchouameni", "Valverde", "Vidal", "zaire", "Zielinski", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Erikson", "Kesseye", "Vitiniha", "Soboslize", "Maddison", "Goretga", "Wirtz", "Xhaka", "Kante", "RobenNeves", "Sovic","Bellingham"]
 
 const RBlst = ["White", "Hakimi", "Arnold", "Walker", "Konde", "Carvajal", "Dumfries"]
 
-const LBlst = ["Cancelo", "Balde", "Alba", "THernandez", "FMendy", "Davies", "Robertson", "Gvardiol"]
+const LBlst = ["Cancelo", "Balde", "Alba", "THernandez", "FMendy", "Davies", "Robertson", "Gvardiol","Cucurella"]
 
-const CBlst = ["Akanji", "Araujo", "Deligt", "Gabriel", "Ake", "Stones", "Upamecano", "Vandijk", "IMartinez", "Saliba", "Rudiger", "Otamendy", "Militao", "Marquinhos", "Konate", "RDias", "Bastoni", "Gomez", "Kim"]
+const CBlst = ["Akanji", "Araujo", "Deligt", "Gabriel", "Ake", "Stones", "Upamecano", "Vandijk", "IMartinez", "Saliba", "Rudiger", "Otamendy", "Militao", "Marquinhos", "Konate", "RDias", "Bastoni", "Gomez", "Kim","Cubarsi"]
 
-const GKlst = ["Alisson", "Costa", "Donaroma", "Ederson", "Emiliano", "Terestegen", "Oblack", "Courtois", "Szczesny", "Raya", "Maignan", "Neuer", "Summer"]
+const GKlst = ["Alisson", "Costa", "Donaroma", "Ederson", "Emiliano", "Terestegen", "Oblack", "Courtois", "Szczesny", "Raya", "Maignan", "Neuer", "Summer","Martin"]
 
 let SUB_PLAYER = []
 
-const LogoT = ["Liverpool", "Barca", "RealM", "Inter", "VillaR", "Paris", "AcMilano", "Joventoos", "ATM", "Tatenham", "ManU", "ManC", "Alnasr", "Ajax", "Alhelal", "ATB", "Aston"]
+const LogoT = ["Liverpool", "Barca", "RealM", "Inter", "VillaR", "Paris", "AcMilano", "Joventoos", "ATM", "Tatenham", "ManU", "ManC", "Alnasr", "Ajax", "Alhelal", "ATB", "Aston","Bayern"]
 
 
 let players = localStorage.getItem("player_num")

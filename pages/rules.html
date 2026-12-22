@@ -1,0 +1,423 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset=utf8>
+  <meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <style>
+    :root {
+      color-scheme: light;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px)
+    }
+
+    html {
+      scroll-padding-top: env(safe-area-inset-top, 0px)
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font: 14px -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #fff;
+      color: #000
+    }
+
+    img {
+      max-width: 100%
+    }
+
+    [hidden]:not([hidden=until-found i]) {
+      display: none !important
+    }
+  </style>
+</head>
+
+<body>
+  <title>Community Rules</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap">
+  <style>
+    /* Layout: one centered column on a deep-navy to periwinkle sky gradient; frosted rule cards, a four-step enforcement ladder, and a light footer. */
+    :root {
+      --navy: #0b0e55;
+      --indigo: #1a24b0;
+      --cobalt: #2f3dd6;
+      --periwinkle: #8c9ef8;
+      --mist: #e3e7ff;
+      --glass: rgba(9, 12, 78, 0.52);
+      --glass-strong: rgba(9, 12, 78, 0.7);
+      --line: rgba(227, 231, 255, 0.2);
+      --soft: rgba(227, 231, 255, 0.78);
+      --alert: #ffc2b5;
+      --font-display: "Sora", "Inter", system-ui, sans-serif;
+      --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+      color-scheme: dark;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--indigo);
+      background-image: linear-gradient(180deg, #0a0d62 0%, #1a24b0 30%, #4659dc 65%, #8c9ef8 100%);
+      color: var(--mist);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      padding-left: max(16px, env(safe-area-inset-left, 0px));
+      padding-right: max(16px, env(safe-area-inset-right, 0px));
+      padding-block: 56px 40px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 56px;
+    }
+
+    .wrap>* {
+      min-width: 0;
+    }
+
+    /* Header */
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--periwinkle);
+      margin: 0 0 16px;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      margin: 0 0 18px;
+      font-size: clamp(2.4rem, 8vw, 4.2rem);
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      color: #fff;
+      text-wrap: balance;
+    }
+
+    .lede {
+      font-size: 1.1rem;
+      max-width: 56ch;
+      margin: 0;
+      color: var(--soft);
+    }
+
+    /* Principles */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .pillar {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px 22px;
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03));
+    }
+
+    .pillar b {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .pillar span {
+      font-size: 0.93rem;
+      color: var(--soft);
+    }
+
+    /* Section headings */
+    h2 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.5rem;
+      margin: 0 0 20px;
+      color: #fff;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+    }
+
+    /* Rules */
+    .rules {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+      gap: 16px;
+    }
+
+    .rule {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 6px 18px;
+      background: var(--glass);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 24px;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      transition: transform .2s ease, border-color .2s ease;
+    }
+
+    .rule:hover {
+      transform: translateY(-3px);
+      border-color: rgba(227, 231, 255, 0.45);
+    }
+
+    .rule .n {
+      grid-row: span 2;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--navy);
+      background: linear-gradient(145deg, #fff, var(--periwinkle));
+      font-variant-numeric: tabular-nums;
+    }
+
+    .rule h3 {
+      margin: 2px 0 0;
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .rule p {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--soft);
+    }
+
+    /* Enforcement */
+    .ladder {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px;
+    }
+
+    .step {
+      position: relative;
+      background: var(--glass-strong);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px 20px 22px;
+    }
+
+    .step small {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--periwinkle);
+      margin-bottom: 8px;
+    }
+
+    .step b {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: #fff;
+      display: block;
+    }
+
+    .step span {
+      font-size: 0.88rem;
+      color: var(--soft);
+    }
+
+    .step.last {
+      border-color: rgba(255, 194, 181, 0.55);
+    }
+
+    .step.last small {
+      color: var(--alert);
+    }
+
+    .note {
+      margin: 16px 0 0;
+      font-size: 0.92rem;
+      color: var(--soft);
+    }
+
+    /* Report box */
+    .report {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      border-radius: 22px;
+      padding: 28px;
+      background: #fff;
+      color: var(--navy);
+    }
+
+    .report>div {
+      flex: 1 1 280px;
+      min-width: 0;
+    }
+
+    .report h2 {
+      color: var(--navy);
+      margin-bottom: 6px;
+      font-size: 1.3rem;
+    }
+
+    .report p {
+      margin: 0;
+      color: #2b3070;
+      font-size: 0.97rem;
+    }
+
+    .pill {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #fff;
+      background: linear-gradient(135deg, var(--cobalt), var(--indigo));
+      padding: 12px 22px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Footer sits on the light end of the gradient */
+    footer {
+      text-align: center;
+      color: var(--navy);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    footer p {
+      margin: 0 0 4px;
+    }
+
+    :focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rule {
+        transition: none;
+      }
+
+      .rule:hover {
+        transform: none;
+      }
+    }
+  </style>
+
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">Community guidelines</p>
+      <h1>Community Rules</h1>
+      <p class="lede">We want this to be a place people enjoy coming back to. These rules keep it friendly, fair and
+        safe for everyone who joins.</p>
+    </header>
+
+    <section class="pillars" aria-label="Our principles">
+      <div class="pillar"><b>Respect</b><span>Treat every member the way you would like to be treated.</span></div>
+      <div class="pillar"><b>Safety</b><span>Protect people, their privacy and their personal information.</span></div>
+      <div class="pillar"><b>Fairness</b><span>Rules apply equally to everyone, including the moderators.</span></div>
+    </section>
+
+    <section>
+      <h2>The rules</h2>
+      <ol class="rules">
+        <li class="rule"><span class="n">1</span>
+          <h3>Be respectful</h3>
+          <p>Disagree with ideas, not people. Insults, harassment and personal attacks are not allowed.</p>
+        </li>
+        <li class="rule"><span class="n">2</span>
+          <h3>No hate or discrimination</h3>
+          <p>Slurs and attacks based on race, religion, gender, sexuality, disability or nationality will not be
+            tolerated.</p>
+        </li>
+        <li class="rule"><span class="n">3</span>
+          <h3>Keep everyone safe</h3>
+          <p>No threats, doxxing or content that encourages harm to others or yourself.</p>
+        </li>
+        <li class="rule"><span class="n">4</span>
+          <h3>No spam or advertising</h3>
+          <p>Do not post unsolicited ads, referral links or repeated messages. Ask a moderator before promoting
+            anything.</p>
+        </li>
+        <li class="rule"><span class="n">5</span>
+          <h3>Stay on topic</h3>
+          <p>Post in the channel that fits your message so conversations stay easy to follow.</p>
+        </li>
+        <li class="rule"><span class="n">6</span>
+          <h3>Appropriate content only</h3>
+          <p>No adult, graphic or illegal content anywhere, including profile pictures and usernames.</p>
+        </li>
+        <li class="rule"><span class="n">7</span>
+          <h3>Respect privacy and copyright</h3>
+          <p>Do not share anyone's personal details or pirated material. Credit creators when you share their work.</p>
+        </li>
+        <li class="rule"><span class="n">8</span>
+          <h3>Listen to moderators</h3>
+          <p>Follow staff instructions in the moment. If you disagree, appeal privately instead of arguing in public.
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>What happens if a rule is broken</h2>
+      <ol class="ladder">
+        <li class="step"><small>Step 1</small><b>Warning</b><span>A private message explaining what went wrong.</span>
+        </li>
+        <li class="step"><small>Step 2</small><b>Mute</b><span>You cannot post for 24 hours.</span></li>
+        <li class="step"><small>Step 3</small><b>Temporary ban</b><span>Removed from the community for 7 days.</span>
+        </li>
+        <li class="step last"><small>Step 4</small><b>Permanent ban</b><span>Removed for good, with no return.</span>
+        </li>
+      </ol>
+      <p class="note">Serious violations, such as threats or illegal content, can skip straight to a ban.</p>
+    </section>
+
+    <section class="report">
+      <div>
+        <h2>See something wrong?</h2>
+        <p>Message any moderator privately with a link or screenshot. Reports are always kept confidential.</p>
+      </div>
+      <span class="pill">Contact a moderator</span>
+    </section>
+
+    <footer>
+      <p>Last updated November 26, 2026</p>
+      <p>By taking part, you agree to follow these rules.</p>
+    </footer>
+  </main>
+
+</body>
+
+</html>

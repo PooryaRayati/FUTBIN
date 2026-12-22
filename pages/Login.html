@@ -12,7 +12,15 @@
 </head>
 
 <body>
-    <!-- From Uiverse.io by Yaya12085 -->
+    <div class="notification_auth">
+        <p id="text"></p>
+        <svg style="color: rgb(255, 185, 185);" xmlns="http://www.w3.org/2000/svg" width="1.6em" height="1.6em" viewBox="0 0 1024 1024">
+            <path d="M0 0h1024v1024H0z" fill="none" />
+            <path fill="currentColor"
+                d="m955.7 856l-416-720c-6.2-10.7-16.9-16-27.7-16s-21.6 5.3-27.7 16l-416 720C56 877.4 71.4 904 96 904h832c24.6 0 40-26.6 27.7-48M480 416c0-4.4 3.6-8 8-8h48c4.4 0 8 3.6 8 8v184c0 4.4-3.6 8-8 8h-48c-4.4 0-8-3.6-8-8zm32 352a48.01 48.01 0 0 1 0-96a48.01 48.01 0 0 1 0 96" />
+        </svg>
+
+    </div>
 
     <a href="../index.html">
         <div class="back">
@@ -36,11 +44,9 @@
             <div class="input-group">
                 <label for="password">Password</label>
                 <input type="password" name="password" id="password" placeholder="">
-                <div class="forgot">
-                    <a rel="noopener noreferrer" href="#">?Forgot Password</a>
-                </div>
             </div>
-            <button class="sign">Sign in</button>
+            <br>
+            <button type="submit" id="submit" class="sign">Sign in</button>
         </form>
         <div class="social-message">
             <div class="line"></div>
@@ -74,6 +80,7 @@
             <a rel="noopener noreferrer" href="./Signup.html" class="">Sign up</a>
         </p>
     </div>
+    <script src="../js/Login.js"></script>
 </body>
 
 </html>

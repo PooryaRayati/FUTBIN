@@ -1,4 +1,4 @@
-/* From Uiverse.io by Yaya12085 */
+
 body {
   direction: rtl;
   padding: 20px;
@@ -155,3 +155,25 @@ body {
   justify-content: center;
 }
 
+
+
+.notification_auth{
+    background-color: rgba(255, 0, 76, 0.815);
+    padding-inline: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    position: fixed;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    top: 20px;
+    left: 30px;
+    animation: show 1s ease alternate;
+}
+
+@keyframes show {
+  from{opacity: 0;transform: translateX(-200px);}
+  to{opacity: 1;transform: translateX(0px);}
+}

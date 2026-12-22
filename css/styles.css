@@ -1,20 +1,30 @@
 @font-face {
     font-family: "Vazir";
     src: url(../vazir-font-v16.1.0/Vazir-Medium.woff2);
+}
 
+@font-face {
+    font-family: "ASP";
+    src: url("/Fonts/Asap_Sharp/static/AsapSharp-BoldItalic.ttf");
 }
 
 
 body {
     direction: rtl;
-    padding: 20px;
+    padding: 0px 20px 20px 20px;
     font-family: "Vazir";
     background: #005227;
     background: linear-gradient(0deg, rgba(0, 82, 39, 1) 0%, rgba(0, 46, 16, 1) 78%, rgba(2, 0, 36, 1) 95%);
+    background-image: url("../images/bg_index.jpg");
+    background-position: center;
+    background-size: cover;
+    /* background-repeat: no-repeat; */
     color: #ffffff;
     display: flex;
+    height: 100vh;
     flex-direction: column;
     align-items: center;
+    margin-top: 0px;
 }
 
 button {
@@ -816,13 +826,14 @@ button {
     align-items: center;
     justify-content: space-between;
     width: 100%;
+    margin-top: 15px;
 }
 
 header {
     width: 100%;
 }
 
-.header a{
+.header a {
     text-decoration: none;
     color: #fff;
 }
@@ -839,11 +850,7 @@ header {
     padding-inline: 10px;
 }
 
-.smartbox3 {
-    border-radius: 0px 10px 10px 0px;
-    border: 1px solid #ffffff5b;
-    padding-inline: 10px;
-}
+
 
 .btn_head {
     background: none;
@@ -862,7 +869,7 @@ header {
     gap: 5px;
 }
 
-#menu{
+#menu {
     display: none;
 }
 
@@ -913,45 +920,49 @@ header {
     transform: scale(0.95);
 }
 
-.smartbox3 {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
 
 
-#notif_btn{
+
+#notif_btn {
     position: relative;
 }
 
-.notification{
-  position: absolute;
-  bottom: -292px;
-  width: 210px;
-  height: 260px;
-  background-color: #1b1b1b;
-  font-size: 15px;
-  padding-inline: 20px;
-  padding-top: 10px;
-  padding-bottom: 10px;
-  border-radius: 20px;
-  animation: notif 1s ease alternate;
+.notification {
+    position: absolute;
+    z-index: 2;
+    bottom: -292px;
+    width: 210px;
+    height: 260px;
+    background-color: #1b1b1b;
+    font-size: 15px;
+    padding-inline: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    animation: notif 1s ease alternate;
 }
 
-.notifArrow{
+.notifArrow {
     position: absolute;
     color: #1b1b1b;
     top: -17px;
     right: 110px;
-    
+
 }
 
 @keyframes notif {
-    from{opacity: 0;transform: translateY(50px);}
-    to{opacity: 1;transform: translateY(0px);}
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0px);
+    }
 }
 
-.redNotif{
+.redNotif {
     width: 10px;
     height: 10px;
     background-color: red;
@@ -959,5 +970,582 @@ header {
     position: absolute;
     top: 0px;
     right: 0px;
+}
+
+
+
+/* menu  --------------------- */
+
+.smartbox3 {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border-radius: 0px 10px 10px 0px;
+    border: 1px solid #ffffff5b;
+    padding-inline: 10px;
+    gap: 10px;
+    width: 70px;
+}
+
+
+.menu-box {
+    position: absolute;
+    z-index: 2;
+    display: none;
+    align-items: end;
+    flex-direction: column;
+    justify-content: start;
+    width: 150px;
+    height: 210px;
+    background-color: rgba(2, 0, 36, 0.966);
+    border: #575757 1px solid;
+    border-radius: 5px 5px 20px 20px;
+    right: 0px;
+    top: 35px;
+    padding: 20px;
+    font-family: "ASP";
+    gap: 10px;
+}
+
+@keyframes menu-box_anim {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.menu-box div {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 10px;
+    padding: 5px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.menu-box div:hover {
+    background-color: #ffffff;
+    transition: 1s all;
+    padding-left: 8px;
+    padding-bottom: 8px;
+    color: #313131;
+}
+
+.menu-box div:not(:hover) {
+    background-color: none;
+    transition: 1s all;
+    color: #ffffff;
+}
+
+.menu-box svg {
+    color: rgb(109, 109, 109);
+}
+
+.Logout_but {
+    color: rgb(255, 64, 64);
+}
+
+.Logout_but:hover {
+    background-color: #ff2c2c !important;
+    transition: 1s all !important;
+    color: #ffffff !important;
+}
+
+.Logout_but svg {
+    color: #ff2c2c;
+}
+
+
+
+
+
+/* premium Card ------------------ */
+
+.card {
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+    width: 14rem;
+    height: auto;
+    background-color: rgb(122, 48, 143);
+    background-image: radial-gradient(circle at 0% 0%,
+            rgb(37, 7, 44) 15%,
+            rgba(0, 0, 0, 0) 75%),
+        radial-gradient(circle at 100% 100%,
+            rgb(25, 2, 31, 0.9) 15%,
+            rgba(0, 0, 0, 0) 150%),
+        linear-gradient(135deg,
+            rgba(24, 8, 28, 0) 0%,
+            rgb(122, 48, 143) 50%,
+            rgba(24, 8, 28, 0) 100%);
+    border-radius: 0.5rem;
+    animation: premium_anim1 1s ease alternate;
+}
+
+@keyframes premium_anim1 {
+    from {
+        opacity: 0;
+        transform: translateX(200px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+.cardA::before {
+    content: "";
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 2rem;
+    height: 2rem;
+    background-color: rgb(122, 48, 143);
+    background-image: linear-gradient(0deg,
+            rgba(118, 42, 180, 1) 0%,
+            rgb(199, 95, 228) 75%);
+    border-radius: 9999px;
+    box-shadow: 0 1px 5px 3px rgb(199, 95, 228), 0 0 30px 5px rgb(199, 95, 228);
+}
+
+.cardA .title {
+    font-size: 1rem;
+    color: white;
+    font-weight: 600;
+}
+
+.card .pricing {
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 600;
+}
+
+.card .pricing .pricing-time,
+.card .sub-title {
+    font-size: 0.75rem;
+    color: rgb(184, 132, 199);
+    font-weight: 500;
+}
+
+.card .list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.75rem;
+    color: white;
+    font-weight: 500;
+    padding-right: 0px;
+    list-style: none;
+    text-align: left;
+}
+
+.card .list .list-item .check {
+    margin-right: 0.25rem;
+    font-size: 1rem;
+    color: rgb(199, 95, 228);
+    font-weight: 900;
+}
+
+.card .button {
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    width: 100%;
+    height: fit-content;
+    background-color: rgb(122, 48, 143);
+    font-size: 0.75rem;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0px 0px 2px 1px rgb(122, 48, 143);
+    transition: all 0.3s cubic-bezier(1, 0, 0, 1);
+}
+
+.card .button .text-button {
+    position: relative;
+    z-index: 10;
+}
+
+.card .button::before,
+.card .button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    transition: all 0.3s ease-in-out;
+}
+
+.card .button::before {
+    left: 0;
+    background-image: radial-gradient(circle at 0% 45%,
+            rgba(16, 5, 36, 1) 19%,
+            rgba(16, 5, 36, 0.26) 46%,
+            rgba(16, 5, 36, 0) 100%);
+}
+
+.card .button::after {
+    right: 0;
+    background-image: radial-gradient(circle at 100% 45%,
+            rgba(16, 5, 36, 1) 19%,
+            rgba(16, 5, 36, 0.26) 46%,
+            rgba(16, 5, 36, 0) 100%);
+}
+
+.card .button:hover {
+    box-shadow: 0px 0px 20px 0 rgb(122, 48, 143);
+}
+
+.card .button:hover::before,
+.card .button:hover::after {
+    width: 0;
+    opacity: 0;
+}
+
+.cardA {
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+    width: 14rem;
+    height: auto;
+    background-color: rgb(122, 48, 143);
+    background-image: radial-gradient(circle at 0% 0%,
+            rgb(37, 7, 44) 15%,
+            rgba(0, 0, 0, 0) 75%),
+        radial-gradient(circle at 100% 100%,
+            rgb(25, 2, 31, 0.9) 15%,
+            rgba(0, 0, 0, 0) 150%),
+        linear-gradient(135deg,
+            rgba(24, 8, 28, 0) 0%,
+            rgb(122, 48, 143) 50%,
+            rgba(24, 8, 28, 0) 100%);
+    border-radius: 0.5rem;
+    animation: premium_anim1 1s ease alternate;
+}
+
+@keyframes premium_anim1 {
+    from {
+        opacity: 0;
+        transform: translateX(200px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+.cardA::before {
+    content: "";
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 2rem;
+    height: 2rem;
+    background-color: rgb(122, 48, 143);
+    background-image: linear-gradient(0deg,
+            rgba(118, 42, 180, 1) 0%,
+            rgb(199, 95, 228) 75%);
+    border-radius: 9999px;
+    box-shadow: 0 1px 5px 3px rgb(199, 95, 228), 0 0 30px 5px rgb(199, 95, 228);
+}
+
+.cardA .title {
+    font-size: 1rem;
+    color: white;
+    font-weight: 600;
+}
+
+.cardA .pricing {
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 600;
+}
+
+.cardA .pricing .pricing-time,
+.cardA .sub-title {
+    font-size: 0.75rem;
+    color: rgb(184, 132, 199);
+    font-weight: 500;
+}
+
+.cardA .list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.75rem;
+    color: white;
+    font-weight: 500;
+    padding-right: 0px;
+    list-style: none;
+    text-align: left;
+}
+
+.cardA .list .list-item .check {
+    margin-right: 0.25rem;
+    font-size: 1rem;
+    color: rgb(199, 95, 228);
+    font-weight: 900;
+}
+
+.cardA .button {
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    width: 100%;
+    height: fit-content;
+    background-color: rgb(122, 48, 143);
+    font-size: 0.75rem;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0px 0px 2px 1px rgb(122, 48, 143);
+    transition: all 0.3s cubic-bezier(1, 0, 0, 1);
+}
+
+.cardA .button .text-button {
+    position: relative;
+    z-index: 10;
+}
+
+.cardA .button::before,
+.cardA .button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    transition: all 0.3s ease-in-out;
+}
+
+.cardA .button::before {
+    left: 0;
+    background-image: radial-gradient(circle at 0% 45%,
+            rgba(16, 5, 36, 1) 19%,
+            rgba(16, 5, 36, 0.26) 46%,
+            rgba(16, 5, 36, 0) 100%);
+}
+
+.cardA .button::after {
+    right: 0;
+    background-image: radial-gradient(circle at 100% 45%,
+            rgba(16, 5, 36, 1) 19%,
+            rgba(16, 5, 36, 0.26) 46%,
+            rgba(16, 5, 36, 0) 100%);
+}
+
+.cardA .button:hover {
+    box-shadow: 0px 0px 20px 0 rgb(122, 48, 143);
+}
+
+.cardA .button:hover::before,
+.cardA .button:hover::after {
+    width: 0;
+    opacity: 0;
+}
+
+
+.card2 {
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+    width: 14rem;
+    height: auto;
+    background-color: rgb(143, 126, 48);
+    background-image: radial-gradient(circle at 0% 0%,
+            rgb(44, 35, 7) 15%,
+            rgba(0, 0, 0, 0) 75%),
+        radial-gradient(circle at 100% 100%,
+            rgba(31, 31, 2, 0.9) 15%,
+            rgba(0, 0, 0, 0) 150%),
+        linear-gradient(135deg,
+            rgba(28, 27, 8, 0) 0%,
+            rgb(143, 129, 48) 50%,
+            rgba(21, 28, 8, 0) 100%);
+    border-radius: 0.5rem;
+    animation: premium_anim2 1s ease alternate;
+}
+
+@keyframes premium_anim2 {
+    from {
+        opacity: 0;
+        transform: translateX(-200px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+
+.card2::before {
+    content: "";
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 2rem;
+    height: 2rem;
+    background-color: rgb(137, 143, 48);
+    background-image: linear-gradient(0deg,
+            rgb(178, 180, 42) 0%,
+            rgb(193, 228, 95) 75%);
+    border-radius: 9999px;
+    box-shadow: 0 1px 5px 3px rgb(208, 228, 95), 0 0 30px 5px rgb(215, 228, 95);
+}
+
+.card2 .title {
+    font-size: 1rem;
+    color: white;
+    font-weight: 600;
+}
+
+.card2 .pricing {
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 600;
+}
+
+.card2 .pricing .pricing-time,
+.card2 .sub-title {
+    font-size: 0.75rem;
+    color: rgb(192, 199, 132);
+    font-weight: 500;
+}
+
+.card2 .list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.75rem;
+    color: white;
+    font-weight: 500;
+    padding-right: 0px;
+    list-style: none;
+    text-align: left;
+}
+
+.card2 .list .list-item .check {
+    margin-right: 0.25rem;
+    font-size: 1rem;
+    color: rgb(228, 181, 95);
+    font-weight: 900;
+}
+
+.card2 .button {
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    width: 100%;
+    height: fit-content;
+    background-color: rgb(143, 137, 48);
+    font-size: 0.75rem;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0px 0px 2px 1px rgb(143, 137, 48);
+    transition: all 0.3s cubic-bezier(1, 0, 0, 1);
+}
+
+.card2 .button .text-button {
+    position: relative;
+    z-index: 10;
+}
+
+.card2 .button::before,
+.card2 .button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    transition: all 0.3s ease-in-out;
+}
+
+.card2 .button::before {
+    left: 0;
+    background-image: radial-gradient(circle at 0% 45%,
+            rgb(34, 36, 5) 19%,
+            rgba(34, 36, 5, 0.26) 46%,
+            rgba(34, 36, 5, 0) 100%);
+}
+
+.card2 .button::after {
+    right: 0;
+    background-image: radial-gradient(circle at 100% 45%,
+            rgb(36, 34, 5) 19%,
+            rgba(36, 33, 5, 0.26) 46%,
+            rgba(30, 36, 5, 0) 100%);
+}
+
+.card2 .button:hover {
+    box-shadow: 0px 0px 20px 0 rgb(126, 143, 48);
+}
+
+.card2 .button:hover::before,
+.card2 .button:hover::after {
+    width: 0;
+    opacity: 0;
+}
+
+.CardBg {
+    position: fixed;
+    z-index: 10;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(30px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.premium-Back {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: #222222;
+    border-radius: 20px;
+    border: #fbfdff 2px solid;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: #005228a9;
+    width: 100%;
+    height: 100px;
+    border-radius: 20px 20px 0px 0px;
+
 }
 
