@@ -99,22 +99,22 @@ const CFlst = ["Haaland", "Mbappe", "Ronaldo", "Alvarez", "Cavani", "Felix", "Gr
 const RWlst = ["Kubo", "Asensio", "Sancho", "Yamal", "Rodrygo", "Salah", "Messi", "Foden", "Dybala", "Dembele", "Chiesa", "Saka", "Genabry", "Olise", "Cherki", "Doue", "Marmoosh", "Adeyemi", "Simone", "Barcola"]
 const LWlst = ["Coman", "Doku", "Fati", "Grilish", "LDias", "Leao", "Martinelli", "Neymar", "Nico", "Pulisic", "Raphiniha", "Rashford", "Saviniho", "Sane", "Son", "Vini", "Kvartskhelia", "Mane", "Gordon", "Baena", "Trossard"]
 
-const CMlst = ["Barella", "BFernandes", "Brahim", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer", "Pedri", "Pellegrini", "Rice", "Rodri", "Silva", "Tchouameni", "Valverde", "zaire", "Zielinski", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Vitiniha", "Soboslize", "Maddison", "Wirtz", "Xhaka", "Kante", "RobenNeves", "Sovic", "Bellingham", "Fermin", "Garnacho", "Tonali"]
+const CMlst = ["Barella", "BFernandes", "Brahim", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Debruyne", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer", "Pedri", "Pellegrini", "Rice", "Rodri", "Silva", "Tchouameni", "Valverde", "zaire", "Zielinski", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Vitiniha", "Soboslize", "Maddison", "Wirtz", "Xhaka", "Kante", "RobenNeves", "Sovic", "Bellingham", "Fermin", "Garnacho", "Tonali"]
 
 const RBlst = ["White", "Hakimi", "Arnold", "Walker", "Konde", "Carvajal", "Dumfries"]
 
-const LBlst = ["Cancelo", "Balde", "Alba", "THernandez", "Davies", "Robertson", "Gvardiol", "Cucurella", "Mendes", "Mendi"]
+const LBlst = ["Cancelo", "Balde", "Alba", "THernandez", "Davies", "Robertson", "Gvardiol", "Cucurella", "Mendes", "Mendi", "Martin"]
 
 const CBlst = ["Akanji", "Araujo", "Deligt", "Gabriel", "Ake", "Stones", "Upamecano", "Vandijk", "IMartinez", "Saliba", "Rudiger", "Otamendy", "Militao", "Marquinhos", "Konate", "RDias", "Bastoni", "Kim", "Cubarsi", "Garcia", "LisandroMartinez"]
 
-const GKlst = ["Alisson", "Costa", "Donaroma", "Ederson", "Emiliano", "Terestegen", "Oblack", "Courtois", "Szczesny", "Raya", "Maignan", "Neuer", "Summer", "Martin", "JoanGarcia"]
+const GKlst = ["Alisson", "Costa", "Donaroma", "Ederson", "Emiliano", "Terestegen", "Oblack", "Courtois", "Szczesny", "Raya", "Maignan", "Neuer", "Summer", "JoanGarcia"]
 
 let SUB_PLAYER = []
 let SUB_PLAYERMixed = []
 
 const LogoT = ["Liverpool", "Barca", "RealM", "Inter", "Paris", "AcMilano", "Joventoos", "ATM", "Tatenham", "ManU", "ManC", "Alnasr", "Ajax", "Alhelal", "ATB", "Bayern", "Atalanta", "Sosiedad", "Celta", "Astonvilla", "Everton", "Espaniol", "Brighton", "Napoli", "Betis", "Villareal", "Dortmond", "Rome", "Westham", "Chelsea"]
 
-const Mixed = ["1", "2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34"]
+const Mixed = []
 
 
 
@@ -598,6 +598,7 @@ for (let i = 0; i < players; i++) {
     body.append(teamsheat, hr)
 
     CF.addEventListener("click", () => {
+
         if (i1 < players) {
             i1++;
             setTimeout(() => {
@@ -1453,7 +1454,9 @@ for (let i = 0; i < players; i++) {
 
     sub1.addEventListener("click", () => {
         if (i1 == players && i2 == players && i3 == players && i4 == players && i5 == players && i6 == players && i7 == players && i8 == players && i9 == players && i10 == players && i11 == players) {
-            SUB_PLAYER = [...CFlst, ...CBlst, ...GKlst, ...LWlst, ...CMlst, ...RBlst, ...RWlst, ...LBlst]
+            if(i12 == 0){
+                SUB_PLAYER = [...CFlst, ...CBlst, ...GKlst, ...LWlst, ...CMlst, ...RBlst, ...RWlst, ...LBlst]
+            }
             if (i12 < players) {
                 i12++;
                 setTimeout(() => {
@@ -1778,20 +1781,251 @@ for (let i = 0; i < players; i++) {
 
     sub5.addEventListener("click", () => {
         if (i1 == players && i2 == players && i3 == players && i4 == players && i5 == players && i6 == players && i7 == players && i8 == players && i9 == players && i10 == players && i11 == players) {
-            random_acces = Math.floor(Math.random() * 3)
-            if (random_acces == "2") {
+            random_acces = Math.floor(Math.random() * 2)
+            if (random_acces == "1") {
                 console.log(true)
                 access_mixed = true
-            } else if (random_acces == "1") {
-                console.log(false)
-                access_mixed = false
+                ac_Bellingham = false
+                ac_Messi = false
+                ac_Yamal = false
+                ac_Cherki = false
+                ac_Foden = false
+                ac_Raphiniha = false
+                ac_Nico = false
+                ac_Ronaldo = false
+                ac_Martinez = false
+                ac_Gvardiol = false
+                ac_Dumfries = false
+                ac_Konate = false
+                ac_Cubarsi = false
+                ac_Rodri = false
+                ac_Gavi = false
+                ac_Barella = false
+                ac_Silva = false
+                ac_Dybala = false
+                ac_Haaland = false
+                ac_Pedri = false
+                ac_Dembele = false
+                ac_Doue = false
+                ac_Kvartskhelia = false
+                ac_Stones = false
+                ac_Saka = false
+                ac_Rice = false
+                ac_Olmo = false
+                ac_Fermin = false
+                ac_Odegaard = false
+                ac_Mbappe = false
+                ac_Wirtz = false
+                ac_Soboslize = false
+                ac_Suarez = false
+                ac_Neymar = false
+                ac_Olise = false
+                ac_Kane = false
+                ac_LDias = false
+                ac_Valverde = false
+                ac_Hakimi = false
+                ac_Saliba = false
+                ac_Gabriel = false
+                ac_Araujo = false
+                ac_Debruyne = false
+                ac_Modric = false
+                ac_Grizman = false
+                ac_Alvarez = false
+
+
+                for (i in RWlst) {
+                    if (RWlst[i] == "Messi") {
+                        ac_Messi = true
+                    }
+                    if (RWlst[i] == "Yamal") {
+                        ac_Yamal = true
+                    }
+                    if (RWlst[i] == "Cherki") {
+                        ac_Cherki = true
+                    }
+                    if (RWlst[i] == "Foden") {
+                        ac_Foden = true
+                    }
+                    if (RWlst[i] == "Dybala") {
+                        ac_Dybala = true
+                    }
+                    if (RWlst[i] == "Dembele") {
+                        ac_Dembele = true
+                    }
+                    if (RWlst[i] == "Doue") {
+                        ac_Doue = true
+                    }
+                    if (RWlst[i] == "Saka") {
+                        ac_Saka = true
+                    }
+                    if (RWlst[i] == "Olise") {
+                        ac_Olise = true
+                    }
+                }
+                for (i in LWlst) {
+                    if (LWlst[i] == "Nico") {
+                        ac_Nico = true
+                    }
+                    if (LWlst[i] == "Kvartskhelia") {
+                        ac_Kvartskhelia = true
+                    }
+                    if (LWlst[i] == "Neymar") {
+                        ac_Neymar = true
+                    }
+                    if (LWlst[i] == "LDias") {
+                        ac_LDias = true
+                    }
+                    if (LWlst[i] == "Raphiniha") {
+                        ac_Raphiniha = true
+                    }
+                }
+                for (i in CFlst) {
+                    if (CFlst[i] == "Ronaldo") {
+                        ac_Ronaldo = true
+                    }
+                    if (CFlst[i] == "Martinez") {
+                        ac_Martinez = true
+                    }
+                    if (CFlst[i] == "Haaland") {
+                        ac_Haaland = true
+                    }
+                    if (CFlst[i] == "Mbappe") {
+                        ac_Mbappe = true
+                    }
+                    if (CFlst[i] == "Suarez") {
+                        ac_Suarez = true
+                    }
+                    if (CFlst[i] == "Kane") {
+                        ac_Kane = true
+                    }
+                    if (CFlst[i] == "Grizman") {
+                        ac_Grizman = true
+                    }
+                    if (CFlst[i] == "Alvarez") {
+                        ac_Alvarez = true
+                    }
+                }
+                for (i in LBlst) {
+                    if (LBlst[i] == "Gvardiol") {
+                        ac_Gvardiol = true
+                    }
+                }
+                for (i in RBlst) {
+                    if (RBlst[i] == "Dumfries") {
+                        ac_Dumfries = true
+                    }
+                    if (RBlst[i] == "Hakimi") {
+                        ac_Hakimi = true
+                    }
+                }
+                for (i in CBlst) {
+                    if (CBlst[i] == "Konate") {
+                        ac_Konate = true
+                    }
+                    if (CBlst[i] == "Cubarsi") {
+                        ac_Cubarsi = true
+                    }
+                    if (CBlst[i] == "Stones") {
+                        ac_Stones = true
+                    }
+                    if (CBlst[i] == "Saliba") {
+                        ac_Saliba = true
+                    }
+                    if (CBlst[i] == "Gabriel") {
+                        ac_Gabriel = true
+                    }
+                    if (CBlst[i] == "Araujo") {
+                        ac_Araujo = true
+                    }
+                }
+                for (i in CMlst) {
+                    if (CMlst[i] == "Rodri") {
+                        ac_Rodri = true
+                    }
+                    if (CMlst[i] == "Rice") {
+                        ac_Rice = true
+                    }
+                    if (CMlst[i] == "Gavi") {
+                        ac_Gavi = true
+                    }
+                    if (CMlst[i] == "Barella") {
+                        ac_Barella = true
+                    }
+                    if (CMlst[i] == "Silva") {
+                        ac_Silva = true
+                    }
+                    if (CMlst[i] == "Bellingham") {
+                        ac_Bellingham = true
+                    }
+                    if (CMlst[i] == "Pedri") {
+                        ac_Pedri = true
+                    }
+                    if (CMlst[i] == "Olmo") {
+                        ac_Olmo = true
+                    }
+                    if (CMlst[i] == "Fermin") {
+                        ac_Fermin = true
+                    }
+                    if (CMlst[i] == "Odegaard") {
+                        ac_Odegaard = true
+                    }
+                    if (CMlst[i] == "Wirtz") {
+                        ac_Wirtz = true
+                    }
+                    if (CMlst[i] == "Soboslize") {
+                        ac_Soboslize = true
+                    }
+                    if (CMlst[i] == "Valverde") {
+                        ac_Valverde = true
+                    }
+                    if (CMlst[i] == "Modric") {
+                        ac_Modric = true
+                    }
+                    if (CMlst[i] == "Debruyne") {
+                        ac_Debruyne = true
+                    }
+                }
+                if (ac_Bellingham && ac_Messi) { Mixed.push("34") }
+                if (ac_Yamal && ac_Nico) { Mixed.push("33") }
+                if (ac_Rodri && ac_Gvardiol) { Mixed.push("32") }
+                if (ac_Silva && ac_Dumfries && ac_Konate) { Mixed.push("31") }
+                if (ac_Ronaldo && ac_Messi) { Mixed.push("30") }
+                if (ac_Barella && ac_Martinez) { Mixed.push("29") }
+                if (ac_Foden && ac_Cherki) { Mixed.push("28") }
+                if (ac_Yamal && ac_Messi) { Mixed.push("27") }
+                if (ac_Cubarsi && ac_Gavi) { Mixed.push("26") }
+                if (ac_Yamal && ac_Raphiniha) { Mixed.push("25") }
+                if (ac_Ronaldo && ac_Dybala) { Mixed.push("24") }
+                if (ac_Haaland && ac_Bellingham) { Mixed.push("23") }
+                if (ac_Cherki && ac_Haaland) { Mixed.push("22") }
+                if (ac_Dembele && ac_Doue && ac_Kvartskhelia) { Mixed.push("20") }
+                if (ac_Silva && ac_Stones) { Mixed.push("19") }
+                if (ac_Saka && ac_Rice) { Mixed.push("18") }
+                if (ac_Olmo && ac_Fermin) { Mixed.push("17") }
+                if (ac_Yamal && ac_Mbappe) { Mixed.push("15") }
+                if (ac_Soboslize && ac_Wirtz) { Mixed.push("14") }
+                if (ac_Messi && ac_Neymar && ac_Suarez) { Mixed.push("13") }
+                if (ac_Yamal && ac_Doue) { Mixed.push("12") }
+                if (ac_Messi && ac_Ronaldo && ac_Neymar) { Mixed.push("11") }
+                if (ac_LDias && ac_Kane && ac_Olise) { Mixed.push("10") }
+                if (ac_Bellingham && ac_Kane) { Mixed.push("9") }
+                if (ac_Bellingham && ac_Valverde) { Mixed.push("8") }
+                if (ac_Doue && ac_Hakimi) { Mixed.push("7") }
+                if (ac_Saliba && ac_Gabriel) { Mixed.push("6") }
+                if (ac_Cubarsi && ac_Araujo) { Mixed.push("5") }
+                if (ac_Pedri && ac_Gavi) { Mixed.push("4") }
+                if (ac_Rice && ac_Odegaard) { Mixed.push("3") }
+                if (ac_Debruyne && ac_Modric) { Mixed.push("2") }
+                if (ac_Alvarez && ac_Modric) { Mixed.push("1") }
+                new_mixed = [...new Set(Mixed)];
+                console.log(new_mixed)
             } else {
                 console.log(false)
                 access_mixed = false
             }
-            if(access_mixed == true){
-                SUB_PLAYERMixed = [...SUB_PLAYER,...Mixed]
-            }else{
+            if (access_mixed == true) {
+                SUB_PLAYERMixed = [...SUB_PLAYER, ...Mixed]
+            } else {
                 SUB_PLAYERMixed = [...SUB_PLAYER]
             }
             if (i16 < players) {
