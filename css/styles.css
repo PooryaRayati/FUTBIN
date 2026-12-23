@@ -465,6 +465,9 @@ button {
 }
 
 .random_Counter {
+    background-image: url("../images/bg_box_img.jpg");
+    background-position: center;
+    background-size: cover;
     display: flex;
     align-items: center;
     justify-content: space-around;
@@ -495,7 +498,7 @@ button {
     position: fixed;
     z-index: 1;
     top: 0;
-    background-color: rgba(6, 6, 44, 0.767);
+    background-color: rgba(2, 2, 2, 0.767);
     animation: show2 1s ease alternate;
 }
 

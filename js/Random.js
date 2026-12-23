@@ -95,24 +95,28 @@ playRandom();
 
 
 
-const CFlst = ["Haaland", "Mbappe", "Ronaldo", "Alvarez", "Cavani", "Felix", "Grizman", "Havertz", "Giroud", "Ibmobille", "Jessus", "Kane", "Lewandowski", "Morata", "Nunes", "Suarez", "Taremi", "Isack", "Benzema", "Jackson", "Osimhen", "Gakpo", "Lukaku", "Icardi", "Aubameyang", "Martinez", "Hojland", "Torres", "Kean", "Abraham", "Jota", "Firmino", "Gyokeresh", "Solanke", "Watkins", "Schik", "Mitrovich", "Turam","Ekitike"]
-const RWlst = ["Kubo", "Asensio", "Sancho", "Yamal", "Rodrygo", "Salah", "Messi", "Foden", "Dybala", "Dembele", "Chiesa", "Malcom", "Saka", "Genabry", "Olise","Cherki","Doue"]
+const CFlst = ["Haaland", "Mbappe", "Ronaldo", "Alvarez", "Cavani", "Felix", "Grizman", "Havertz", "Ibmobille", "Jessus", "Kane", "Lewandowski", "Nunes", "Suarez", "Taremi", "Isack", "Benzema", "Jackson", "Osimhen", "Gakpo", "Lukaku", "Icardi", "Martinez", "Hojland", "Torres", "Firmino", "Gyokeresh", "Solanke", "Watkins", "Schik", "Turam", "Ekitike", "Vardi", "Pedro"]
+const RWlst = ["Kubo", "Asensio", "Sancho", "Yamal", "Rodrygo", "Salah", "Messi", "Foden", "Dybala", "Dembele", "Chiesa", "Saka", "Genabry", "Olise", "Cherki", "Doue", "Marmoosh", "Adeyemi", "Simone", "Barcola"]
+const LWlst = ["Coman", "Doku", "Fati", "Grilish", "LDias", "Leao", "Martinelli", "Neymar", "Nico", "Pulisic", "Raphiniha", "Rashford", "Saviniho", "Sane", "Son", "Vini", "Kvartskhelia", "Mane", "Gordon", "Baena", "Trossard"]
 
-const LWlst = ["Coman", "Doku", "Fati", "Grilish", "LDias", "Leao", "Martinelli", "Neymar", "Nico", "Pulisic", "Raphiniha", "Rashford", "Saviniho", "Sane", "Son", "Vini", "Kvartskhelia", "Mane","Gordon"]
-
-const CMlst = ["Barella", "BFernandes", "Brahim", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer", "Pedri", "Pellegrini", "Rice", "Rodri", "Silva", "Tchouameni", "Valverde", "Vidal", "zaire", "Zielinski", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Erikson", "Kesseye", "Vitiniha", "Soboslize", "Maddison", "Goretga", "Wirtz", "Xhaka", "Kante", "RobenNeves", "Sovic","Bellingham"]
+const CMlst = ["Barella", "BFernandes", "Brahim", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer", "Pedri", "Pellegrini", "Rice", "Rodri", "Silva", "Tchouameni", "Valverde", "zaire", "Zielinski", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Vitiniha", "Soboslize", "Maddison", "Wirtz", "Xhaka", "Kante", "RobenNeves", "Sovic", "Bellingham", "Fermin", "Garnacho", "Tonali"]
 
 const RBlst = ["White", "Hakimi", "Arnold", "Walker", "Konde", "Carvajal", "Dumfries"]
 
-const LBlst = ["Cancelo", "Balde", "Alba", "THernandez", "FMendy", "Davies", "Robertson", "Gvardiol","Cucurella"]
+const LBlst = ["Cancelo", "Balde", "Alba", "THernandez", "Davies", "Robertson", "Gvardiol", "Cucurella", "Mendes", "Mendi"]
 
-const CBlst = ["Akanji", "Araujo", "Deligt", "Gabriel", "Ake", "Stones", "Upamecano", "Vandijk", "IMartinez", "Saliba", "Rudiger", "Otamendy", "Militao", "Marquinhos", "Konate", "RDias", "Bastoni", "Gomez", "Kim","Cubarsi"]
+const CBlst = ["Akanji", "Araujo", "Deligt", "Gabriel", "Ake", "Stones", "Upamecano", "Vandijk", "IMartinez", "Saliba", "Rudiger", "Otamendy", "Militao", "Marquinhos", "Konate", "RDias", "Bastoni", "Kim", "Cubarsi", "Garcia", "LisandroMartinez"]
 
-const GKlst = ["Alisson", "Costa", "Donaroma", "Ederson", "Emiliano", "Terestegen", "Oblack", "Courtois", "Szczesny", "Raya", "Maignan", "Neuer", "Summer","Martin"]
+const GKlst = ["Alisson", "Costa", "Donaroma", "Ederson", "Emiliano", "Terestegen", "Oblack", "Courtois", "Szczesny", "Raya", "Maignan", "Neuer", "Summer", "Martin", "JoanGarcia"]
 
 let SUB_PLAYER = []
+let SUB_PLAYERMixed = []
 
-const LogoT = ["Liverpool", "Barca", "RealM", "Inter", "VillaR", "Paris", "AcMilano", "Joventoos", "ATM", "Tatenham", "ManU", "ManC", "Alnasr", "Ajax", "Alhelal", "ATB", "Aston","Bayern"]
+const LogoT = ["Liverpool", "Barca", "RealM", "Inter", "Paris", "AcMilano", "Joventoos", "ATM", "Tatenham", "ManU", "ManC", "Alnasr", "Ajax", "Alhelal", "ATB", "Bayern", "Atalanta", "Sosiedad", "Celta", "Astonvilla", "Everton", "Espaniol", "Brighton", "Napoli", "Betis", "Villareal", "Dortmond", "Rome", "Westham", "Chelsea"]
+
+const Mixed = ["1", "2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34"]
+
+
 
 
 let players = localStorage.getItem("player_num")
@@ -1774,6 +1778,22 @@ for (let i = 0; i < players; i++) {
 
     sub5.addEventListener("click", () => {
         if (i1 == players && i2 == players && i3 == players && i4 == players && i5 == players && i6 == players && i7 == players && i8 == players && i9 == players && i10 == players && i11 == players) {
+            random_acces = Math.floor(Math.random() * 3)
+            if (random_acces == "2") {
+                console.log(true)
+                access_mixed = true
+            } else if (random_acces == "1") {
+                console.log(false)
+                access_mixed = false
+            } else {
+                console.log(false)
+                access_mixed = false
+            }
+            if(access_mixed == true){
+                SUB_PLAYERMixed = [...SUB_PLAYER,...Mixed]
+            }else{
+                SUB_PLAYERMixed = [...SUB_PLAYER]
+            }
             if (i16 < players) {
                 i16++;
                 setTimeout(() => {
@@ -1799,25 +1819,25 @@ for (let i = 0; i < players; i++) {
                 let click_2p = null
                 let click_3p = null
                 for (let j = 0; j <= 3; j++) {
-                    let random_num = Math.floor(Math.random() * SUB_PLAYER.length)
+                    let random_num = Math.floor(Math.random() * SUB_PLAYERMixed.length)
                     if (j == 1) {
-                        random115.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
-                        click_1 = SUB_PLAYER[random_num]
+                        random115.style.backgroundImage = `url(../images/${SUB_PLAYERMixed[random_num]}.jpg)`
+                        click_1 = SUB_PLAYERMixed[random_num]
                         click_1p = random_num
 
-                        SUB_PLAYER.splice(random_num, 1)
+                        SUB_PLAYERMixed.splice(random_num, 1)
                     } else if (j == 2) {
-                        random215.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
-                        click_2 = SUB_PLAYER[random_num]
+                        random215.style.backgroundImage = `url(../images/${SUB_PLAYERMixed[random_num]}.jpg)`
+                        click_2 = SUB_PLAYERMixed[random_num]
 
                         click_2p = random_num
-                        SUB_PLAYER.splice(random_num, 1)
+                        SUB_PLAYERMixed.splice(random_num, 1)
                     } else if (j == 3) {
-                        random315.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
-                        click_3 = SUB_PLAYER[random_num]
+                        random315.style.backgroundImage = `url(../images/${SUB_PLAYERMixed[random_num]}.jpg)`
+                        click_3 = SUB_PLAYERMixed[random_num]
 
                         click_3p = random_num
-                        SUB_PLAYER.splice(random_num, 1)
+                        SUB_PLAYERMixed.splice(random_num, 1)
                     }
                 }
                 random115.addEventListener("click", () => {
@@ -1827,7 +1847,7 @@ for (let i = 0; i < players; i++) {
                     random215.style.display = "none"
                     random315.style.display = "none"
                     sub5h1.textContent = ""
-                    SUB_PLAYER.push(click_2, click_3)
+                    SUB_PLAYERMixed.push(click_2, click_3)
                 })
                 random215.addEventListener("click", () => {
                     sub5.style.backgroundImage = `url(../images/${click_2}.jpg)`
@@ -1836,7 +1856,7 @@ for (let i = 0; i < players; i++) {
                     random215.style.display = "none"
                     random315.style.display = "none"
                     sub5h1.textContent = ""
-                    SUB_PLAYER.push(click_1, click_3)
+                    SUB_PLAYERMixed.push(click_1, click_3)
 
                 })
                 random315.addEventListener("click", () => {
@@ -1846,7 +1866,7 @@ for (let i = 0; i < players; i++) {
                     random215.style.display = "none"
                     random315.style.display = "none"
                     sub5h1.textContent = ""
-                    SUB_PLAYER.push(click_2, click_1)
+                    SUB_PLAYERMixed.push(click_2, click_1)
                 })
             }
         }
