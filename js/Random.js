@@ -95,19 +95,19 @@ playRandom();
 
 
 
-const CFlst = ["Haaland", "Mbappe", "Ronaldo", "Alvarez", "Cavani", "Felix", "Grizman", "Havertz", "Ibmobille", "Jessus", "Kane", "Lewandowski", "Nunes", "Suarez", "Taremi", "Isack", "Benzema", "Jackson", "Osimhen", "Gakpo", "Lukaku", "Icardi", "Martinez", "Hojland", "Torres", "Firmino", "Gyokeresh", "Solanke", "Watkins", "Schik", "Turam", "Ekitike", "Vardi", "Pedro"]
-const RWlst = ["Kubo", "Asensio", "Sancho", "Yamal", "Rodrygo", "Salah", "Messi", "Foden", "Dybala", "Dembele", "Chiesa", "Saka", "Genabry", "Olise", "Cherki", "Doue", "Marmoosh", "Adeyemi", "Simone", "Barcola"]
-const LWlst = ["Coman", "Doku", "Fati", "Grilish", "LDias", "Leao", "Martinelli", "Neymar", "Nico", "Pulisic", "Raphiniha", "Rashford", "Saviniho", "Sane", "Son", "Vini", "Kvartskhelia", "Mane", "Gordon", "Baena", "Trossard"]
+const CFlst = ["Haaland","Lookman", "Mbappe", "Ronaldo","Sorloth", "Alvarez", "Cavani", "Felix", "Grizman", "Havertz", "Ibmobille", "Jessus", "Kane", "Lewandowski", "Nunes","Guirassy", "Suarez", "Taremi", "Isack", "Benzema", "Jackson", "Osimhen", "Gakpo", "Lukaku","Retegui", "Icardi", "Martinez", "Hojland", "Torres","Dovbyk", "Firmino", "Gyokeresh", "Solanke", "Watkins","Mitrovic","Dzeko","Depy", "Schik", "Turam", "Ekitike", "Vardi", "Pedro"]
+const RWlst = ["Kubo","Antony", "Asensio", "Sancho", "Yamal", "Rodrygo", "Salah", "Messi", "Foden", "Dybala", "Dembele", "Chiesa", "Saka", "Genabry","Elanga","Greenwood", "Olise","Dimaria","Mahrez", "Cherki", "Doue", "Marmoosh", "Adeyemi", "Simone", "Barcola"]
+const LWlst = ["Coman", "Doku", "Fati", "Grilish", "LDias", "Leao", "Martinelli", "Nico", "Pulisic", "Raphiniha", "Rashford", "Saviniho", "Sane", "Son", "Vini", "Kvartskhelia", "Mane", "Gordon", "Baena", "Trossard"]
 
-const CMlst = ["Barella", "BFernandes", "Brahim", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Debruyne", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer", "Pedri", "Pellegrini", "Rice", "Rodri", "Silva", "Tchouameni", "Valverde", "zaire", "Zielinski", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Vitiniha", "Soboslize", "Maddison", "Wirtz", "Xhaka", "Kante", "RobenNeves", "Sovic", "Bellingham", "Fermin", "Garnacho", "Tonali"]
+const CMlst = ["Barella","Nkuku", "BFernandes", "Brahim","MorganRagers", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Debruyne", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer","Rabiot","Otavio","Caicedo", "Pedri","Reijnders", "Pellegrini", "Rice", "Rodri", "Silva", "Tchouameni", "Valverde", "zaire", "Zielinski","Palhiniha","Locateli", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Vitiniha", "Soboslize", "Maddison", "Wirtz","Merino","Tielemans", "Xhaka","Ruiz", "Kante","Guimaraes","DouglasLuis", "RobenNeves", "Sovic", "Bellingham", "Fermin", "Garnacho", "Tonali","Kulusevski","Isco"]
 
-const RBlst = ["White", "Hakimi", "Arnold", "Walker", "Konde", "Carvajal", "Dumfries"]
+const RBlst = ["White", "Hakimi","james","Timber", "Arnold","Pavard", "Walker", "Konde", "Carvajal","DiLorenzo", "Dumfries"]
 
-const LBlst = ["Cancelo", "Balde", "Alba", "THernandez", "Davies", "Robertson", "Gvardiol", "Cucurella", "Mendes", "Mendi", "Martin"]
+const LBlst = ["Cancelo", "Balde", "Alba", "THernandez", "Davies", "Robertson","Gaya", "Gvardiol", "Cucurella", "Mendes", "Mendi", "Martin"]
 
-const CBlst = ["Akanji", "Araujo", "Deligt", "Gabriel", "Ake", "Stones", "Upamecano", "Vandijk", "IMartinez", "Saliba", "Rudiger", "Otamendy", "Militao", "Marquinhos", "Konate", "RDias", "Bastoni", "Kim", "Cubarsi", "Garcia", "LisandroMartinez"]
+const CBlst = ["Akanji","Mancini", "Araujo", "Deligt", "Gabriel", "Ake", "Stones", "Upamecano", "Vandijk", "IMartinez", "Saliba", "Rudiger", "Otamendy","Konsa","SchlotterBeck","Acerbi","Lenormand","Tah","Pacho", "Militao", "Marquinhos", "Konate", "RDias", "Bastoni", "Kim", "Cubarsi", "Garcia","Bremer", "LisandroMartinez","DeVrij","Gimenez"]
 
-const GKlst = ["Alisson", "Costa", "Donaroma", "Ederson", "Emiliano", "Terestegen", "Oblack", "Courtois", "Szczesny", "Raya", "Maignan", "Neuer", "Summer", "JoanGarcia"]
+const GKlst = ["Alisson", "Costa","Kobel", "Donaroma","Mamardashvili", "Ederson", "Emiliano", "Terestegen", "Oblack", "Courtois", "Szczesny", "Raya", "Maignan", "Neuer","DeGea","Pickford", "Summer","UnaiSimon", "JoanGarcia"]
 
 let SUB_PLAYER = []
 let SUB_PLAYERMixed = []
