@@ -7,6 +7,9 @@ const nextBtn = document.querySelector("#next");
 const prevBtn = document.querySelector("#prev");
 const muteBtn = document.querySelector(".mute");
 const mute_sp = document.querySelector("#mute_sp");
+const send_bt = document.querySelector("#send_bt");
+const text_btn = document.querySelector("#text_btn");
+const load_btn = document.querySelector("#load_btn");
 let saveToPDF = document.querySelector(".change_PDF")
 let save_teamsheet = []
 let i1 = 0
@@ -28,6 +31,9 @@ let i16 = 0
 let M = 0
 let j = 0
 let k = 0
+send_bt.style.display = "none"
+load_btn.style.display = "none"
+text_btn.style.display = "block"
 
 
 
@@ -95,19 +101,19 @@ playRandom();
 
 
 
-const CFlst = ["Haaland","Lookman", "Mbappe", "Ronaldo","Sorloth", "Alvarez", "Cavani", "Felix", "Grizman", "Havertz", "Ibmobille", "Jessus", "Kane", "Lewandowski", "Nunes","Guirassy", "Suarez", "Taremi", "Isack", "Benzema", "Jackson", "Osimhen", "Gakpo", "Lukaku","Retegui", "Icardi", "Martinez", "Hojland", "Torres","Dovbyk", "Firmino", "Gyokeresh", "Solanke", "Watkins","Mitrovic","Dzeko","Depy", "Schik", "Turam", "Ekitike", "Vardi", "Pedro"]
-const RWlst = ["Kubo","Antony", "Asensio", "Sancho", "Yamal", "Rodrygo", "Salah", "Messi", "Foden", "Dybala", "Dembele", "Chiesa", "Saka", "Genabry","Elanga","Greenwood", "Olise","Dimaria","Mahrez", "Cherki", "Doue", "Marmoosh", "Adeyemi", "Simone", "Barcola"]
+const CFlst = ["Haaland", "Lookman", "Mbappe", "Ronaldo", "Sorloth", "Alvarez", "Cavani", "Felix", "Grizman", "Havertz", "Ibmobille", "Jessus", "Kane", "Lewandowski", "Nunes", "Guirassy", "Suarez", "Taremi", "Isack", "Benzema", "Jackson", "Osimhen", "Gakpo", "Lukaku", "Retegui", "Icardi", "Martinez", "Hojland", "Torres", "Dovbyk", "Firmino", "Gyokeresh", "Solanke", "Watkins", "Mitrovic", "Dzeko", "Depy", "Schik", "Turam", "Ekitike", "Vardi", "Pedro"]
+const RWlst = ["Kubo", "Antony", "Asensio", "Sancho", "Yamal", "Rodrygo", "Salah", "Messi", "Foden", "Dybala", "Dembele", "Chiesa", "Saka", "Genabry", "Elanga", "Greenwood", "Olise", "Dimaria", "Mahrez", "Cherki", "Doue", "Marmoosh", "Adeyemi", "Simone", "Barcola"]
 const LWlst = ["Coman", "Doku", "Fati", "Grilish", "LDias", "Leao", "Martinelli", "Nico", "Pulisic", "Raphiniha", "Rashford", "Saviniho", "Sane", "Son", "Vini", "Kvartskhelia", "Mane", "Gordon", "Baena", "Trossard"]
 
-const CMlst = ["Barella","Nkuku", "BFernandes", "Brahim","MorganRagers", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Debruyne", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer","Rabiot","Otavio","Caicedo", "Pedri","Reijnders", "Pellegrini", "Rice", "Rodri", "Silva", "Tchouameni", "Valverde", "zaire", "Zielinski","Palhiniha","Locateli", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Vitiniha", "Soboslize", "Maddison", "Wirtz","Merino","Tielemans", "Xhaka","Ruiz", "Kante","Guimaraes","DouglasLuis", "RobenNeves", "Sovic", "Bellingham", "Fermin", "Garnacho", "Tonali","Kulusevski","Isco"]
+const CMlst = ["Barella", "Nkuku", "BFernandes", "Brahim", "MorganRagers", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Debruyne", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer", "Rabiot", "Otavio", "Caicedo", "Pedri", "Reijnders", "Pellegrini", "Rice", "Rodri", "Silva", "Tchouameni", "Valverde", "zaire", "Zielinski", "Palhiniha", "Locateli", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Vitiniha", "Soboslize", "Maddison", "Wirtz", "Merino", "Tielemans", "Xhaka", "Ruiz", "Kante", "Guimaraes", "DouglasLuis", "RobenNeves", "Sovic", "Bellingham", "Fermin", "Garnacho", "Tonali", "Kulusevski", "Isco"]
 
-const RBlst = ["White", "Hakimi","james","Timber", "Arnold","Pavard", "Walker", "Konde", "Carvajal","DiLorenzo", "Dumfries"]
+const RBlst = ["White", "Hakimi", "james", "Timber", "Arnold", "Pavard", "Walker", "Konde", "Carvajal", "DiLorenzo", "Dumfries"]
 
-const LBlst = ["Cancelo", "Balde", "Alba", "THernandez", "Davies", "Robertson","Gaya", "Gvardiol", "Cucurella", "Mendes", "Mendi", "Martin"]
+const LBlst = ["Cancelo", "Balde", "Alba", "THernandez", "Davies", "Robertson", "Gaya", "Gvardiol", "Cucurella", "Mendes", "Mendi", "Martin"]
 
-const CBlst = ["Akanji","Mancini", "Araujo", "Deligt", "Gabriel", "Ake", "Stones", "Upamecano", "Vandijk", "IMartinez", "Saliba", "Rudiger", "Otamendy","Konsa","SchlotterBeck","Acerbi","Lenormand","Tah","Pacho", "Militao", "Marquinhos", "Konate", "RDias", "Bastoni", "Kim", "Cubarsi", "Garcia","Bremer", "LisandroMartinez","DeVrij","Gimenez"]
+const CBlst = ["Akanji", "Mancini", "Araujo", "Deligt", "Gabriel", "Ake", "Stones", "Upamecano", "Vandijk", "IMartinez", "Saliba", "Rudiger", "Otamendy", "Konsa", "SchlotterBeck", "Acerbi", "Lenormand", "Tah", "Pacho", "Militao", "Marquinhos", "Konate", "RDias", "Bastoni", "Kim", "Cubarsi", "Garcia", "Bremer", "LisandroMartinez", "DeVrij", "Gimenez"]
 
-const GKlst = ["Alisson", "Costa","Kobel", "Donaroma","Mamardashvili", "Ederson", "Emiliano", "Terestegen", "Oblack", "Courtois", "Szczesny", "Raya", "Maignan", "Neuer","DeGea","Pickford", "Summer","UnaiSimon", "JoanGarcia"]
+const GKlst = ["Alisson", "Costa", "Kobel", "Donaroma", "Mamardashvili", "Ederson", "Emiliano", "Terestegen", "Oblack", "Courtois", "Szczesny", "Raya", "Maignan", "Neuer", "DeGea", "Pickford", "Summer", "UnaiSimon", "JoanGarcia"]
 
 let SUB_PLAYER = []
 let SUB_PLAYERMixed = []
@@ -115,6 +121,12 @@ let SUB_PLAYERMixed = []
 const LogoT = ["Liverpool", "Barca", "RealM", "Inter", "Paris", "AcMilano", "Joventoos", "ATM", "Tatenham", "ManU", "ManC", "Alnasr", "Ajax", "Alhelal", "ATB", "Bayern", "Atalanta", "Sosiedad", "Celta", "Astonvilla", "Everton", "Espaniol", "Brighton", "Napoli", "Betis", "Villareal", "Dortmond", "Rome", "Westham", "Chelsea"]
 
 const Mixed = []
+
+
+const Player1lst = []
+const Player2lst = []
+const Player3lst = []
+const Player4lst = []
 
 
 
@@ -463,6 +475,15 @@ for (let i = 0; i < players; i++) {
     HEAD.setAttribute("class", "head")
     const n = Math.floor(Math.random() * LogoT.length)
     HEAD.style.backgroundImage = `url(../images/${LogoT[n]}.jpg)`
+    if(i == 0){
+        Player1lst.push(LogoT[n])
+    }else if(i == 1){
+        Player2lst.push(LogoT[n])
+    }else if(i == 2){
+        Player3lst.push(LogoT[n])
+    }else if(i == 3){
+        Player4lst.push(LogoT[n])
+    }
     LogoT.splice(n, 1)
     const h1H = document.createElement("h1")
     if (i == 0) {
@@ -645,6 +666,15 @@ for (let i = 0; i < players; i++) {
             random1.addEventListener("click", () => {
                 CF.style.backgroundImage = `url(../images/${click_1}.jpg)`
                 save_teamsheet.push(click_1)
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 bg_random.style.display = "none"
                 random1.style.display = "none"
                 random2.style.display = "none"
@@ -655,6 +685,15 @@ for (let i = 0; i < players; i++) {
             random2.addEventListener("click", () => {
                 CF.style.backgroundImage = `url(../images/${click_2}.jpg)`
                 save_teamsheet.push(click_2)
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 bg_random.style.display = "none"
                 random1.style.display = "none"
                 random2.style.display = "none"
@@ -666,7 +705,15 @@ for (let i = 0; i < players; i++) {
             random3.addEventListener("click", () => {
                 CF.style.backgroundImage = `url(../images/${click_3}.jpg)`
                 save_teamsheet.push(click_3)
-                console.log(save_teamsheet)
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 bg_random.style.display = "none"
                 random1.style.display = "none"
                 random2.style.display = "none"
@@ -724,7 +771,15 @@ for (let i = 0; i < players; i++) {
             random11.addEventListener("click", () => {
                 RW.style.backgroundImage = `url(../images/${click_1}.jpg)`
                 bg_random1.style.display = "none"
-                console.log(click_1)
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random11.style.display = "none"
                 random21.style.display = "none"
                 random31.style.display = "none"
@@ -734,6 +789,15 @@ for (let i = 0; i < players; i++) {
             random21.addEventListener("click", () => {
                 RW.style.backgroundImage = `url(../images/${click_2}.jpg)`
                 bg_random1.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random11.style.display = "none"
                 random21.style.display = "none"
                 random31.style.display = "none"
@@ -745,6 +809,15 @@ for (let i = 0; i < players; i++) {
             random31.addEventListener("click", () => {
                 RW.style.backgroundImage = `url(../images/${click_3}.jpg)`
                 bg_random1.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random11.style.display = "none"
                 random21.style.display = "none"
                 random31.style.display = "none"
@@ -802,6 +875,15 @@ for (let i = 0; i < players; i++) {
             random12.addEventListener("click", () => {
                 LW.style.backgroundImage = `url(../images/${click_1}.jpg)`
                 bg_random2.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random12.style.display = "none"
                 random22.style.display = "none"
                 random32.style.display = "none"
@@ -811,6 +893,15 @@ for (let i = 0; i < players; i++) {
             random22.addEventListener("click", () => {
                 LW.style.backgroundImage = `url(../images/${click_2}.jpg)`
                 bg_random2.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random12.style.display = "none"
                 random22.style.display = "none"
                 random32.style.display = "none"
@@ -821,6 +912,15 @@ for (let i = 0; i < players; i++) {
             random32.addEventListener("click", () => {
                 LW.style.backgroundImage = `url(../images/${click_3}.jpg)`
                 bg_random2.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random12.style.display = "none"
                 random22.style.display = "none"
                 random32.style.display = "none"
@@ -878,7 +978,15 @@ for (let i = 0; i < players; i++) {
             random13.addEventListener("click", () => {
                 CM1.style.backgroundImage = `url(../images/${click_1}.jpg)`
                 bg_random3.style.display = "none"
-                console.log(click_1)
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random13.style.display = "none"
                 random23.style.display = "none"
                 random33.style.display = "none"
@@ -888,6 +996,15 @@ for (let i = 0; i < players; i++) {
             random23.addEventListener("click", () => {
                 CM1.style.backgroundImage = `url(../images/${click_2}.jpg)`
                 bg_random3.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random13.style.display = "none"
                 random23.style.display = "none"
                 random33.style.display = "none"
@@ -898,6 +1015,15 @@ for (let i = 0; i < players; i++) {
             random33.addEventListener("click", () => {
                 CM1.style.backgroundImage = `url(../images/${click_3}.jpg)`
                 bg_random3.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random13.style.display = "none"
                 random23.style.display = "none"
                 random33.style.display = "none"
@@ -955,7 +1081,15 @@ for (let i = 0; i < players; i++) {
             random14.addEventListener("click", () => {
                 CMA.style.backgroundImage = `url(../images/${click_1}.jpg)`
                 bg_random4.style.display = "none"
-                console.log(click_1)
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random14.style.display = "none"
                 random24.style.display = "none"
                 random34.style.display = "none"
@@ -965,6 +1099,15 @@ for (let i = 0; i < players; i++) {
             random24.addEventListener("click", () => {
                 CMA.style.backgroundImage = `url(../images/${click_2}.jpg)`
                 bg_random4.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random14.style.display = "none"
                 random24.style.display = "none"
                 random34.style.display = "none"
@@ -975,6 +1118,15 @@ for (let i = 0; i < players; i++) {
             random34.addEventListener("click", () => {
                 CMA.style.backgroundImage = `url(../images/${click_3}.jpg)`
                 bg_random4.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random14.style.display = "none"
                 random24.style.display = "none"
                 random34.style.display = "none"
@@ -1032,6 +1184,15 @@ for (let i = 0; i < players; i++) {
             random15.addEventListener("click", () => {
                 CM2.style.backgroundImage = `url(../images/${click_1}.jpg)`
                 bg_random5.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random15.style.display = "none"
                 random25.style.display = "none"
                 random35.style.display = "none"
@@ -1041,6 +1202,15 @@ for (let i = 0; i < players; i++) {
             random25.addEventListener("click", () => {
                 CM2.style.backgroundImage = `url(../images/${click_2}.jpg)`
                 bg_random5.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random15.style.display = "none"
                 random25.style.display = "none"
                 random35.style.display = "none"
@@ -1052,6 +1222,15 @@ for (let i = 0; i < players; i++) {
             random35.addEventListener("click", () => {
                 CM2.style.backgroundImage = `url(../images/${click_3}.jpg)`
                 bg_random5.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random15.style.display = "none"
                 random25.style.display = "none"
                 random35.style.display = "none"
@@ -1112,6 +1291,15 @@ for (let i = 0; i < players; i++) {
             random16.addEventListener("click", () => {
                 RB.style.backgroundImage = `url(../images/${click_1}.jpg)`
                 bg_random6.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random16.style.display = "none"
                 random26.style.display = "none"
                 random36.style.display = "none"
@@ -1121,6 +1309,15 @@ for (let i = 0; i < players; i++) {
             random26.addEventListener("click", () => {
                 RB.style.backgroundImage = `url(../images/${click_2}.jpg)`
                 bg_random6.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random16.style.display = "none"
                 random26.style.display = "none"
                 random36.style.display = "none"
@@ -1131,6 +1328,15 @@ for (let i = 0; i < players; i++) {
             random36.addEventListener("click", () => {
                 RB.style.backgroundImage = `url(../images/${click_3}.jpg)`
                 bg_random6.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random16.style.display = "none"
                 random26.style.display = "none"
                 random36.style.display = "none"
@@ -1190,6 +1396,15 @@ for (let i = 0; i < players; i++) {
             random17.addEventListener("click", () => {
                 LB.style.backgroundImage = `url(../images/${click_1}.jpg)`
                 bg_random7.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random17.style.display = "none"
                 random27.style.display = "none"
                 random37.style.display = "none"
@@ -1199,6 +1414,15 @@ for (let i = 0; i < players; i++) {
             random27.addEventListener("click", () => {
                 LB.style.backgroundImage = `url(../images/${click_2}.jpg)`
                 bg_random7.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random17.style.display = "none"
                 random27.style.display = "none"
                 random37.style.display = "none"
@@ -1209,6 +1433,15 @@ for (let i = 0; i < players; i++) {
             random37.addEventListener("click", () => {
                 LB.style.backgroundImage = `url(../images/${click_3}.jpg)`
                 bg_random7.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random17.style.display = "none"
                 random27.style.display = "none"
                 random37.style.display = "none"
@@ -1268,6 +1501,15 @@ for (let i = 0; i < players; i++) {
             random18.addEventListener("click", () => {
                 CB1.style.backgroundImage = `url(../images/${click_1}.jpg)`
                 bg_random8.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random18.style.display = "none"
                 random28.style.display = "none"
                 random38.style.display = "none"
@@ -1277,6 +1519,15 @@ for (let i = 0; i < players; i++) {
             random28.addEventListener("click", () => {
                 CB1.style.backgroundImage = `url(../images/${click_2}.jpg)`
                 bg_random8.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random18.style.display = "none"
                 random28.style.display = "none"
                 random38.style.display = "none"
@@ -1287,6 +1538,15 @@ for (let i = 0; i < players; i++) {
             random38.addEventListener("click", () => {
                 CB1.style.backgroundImage = `url(../images/${click_3}.jpg)`
                 bg_random8.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random18.style.display = "none"
                 random28.style.display = "none"
                 random38.style.display = "none"
@@ -1346,6 +1606,15 @@ for (let i = 0; i < players; i++) {
             random19.addEventListener("click", () => {
                 CB2.style.backgroundImage = `url(../images/${click_1}.jpg)`
                 bg_random9.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random19.style.display = "none"
                 random29.style.display = "none"
                 random39.style.display = "none"
@@ -1355,6 +1624,15 @@ for (let i = 0; i < players; i++) {
             random29.addEventListener("click", () => {
                 CB2.style.backgroundImage = `url(../images/${click_2}.jpg)`
                 bg_random9.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random19.style.display = "none"
                 random29.style.display = "none"
                 random39.style.display = "none"
@@ -1365,6 +1643,15 @@ for (let i = 0; i < players; i++) {
             random39.addEventListener("click", () => {
                 CB2.style.backgroundImage = `url(../images/${click_3}.jpg)`
                 bg_random9.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random19.style.display = "none"
                 random29.style.display = "none"
                 random39.style.display = "none"
@@ -1424,6 +1711,15 @@ for (let i = 0; i < players; i++) {
             random10.addEventListener("click", () => {
                 GK.style.backgroundImage = `url(../images/${click_1}.jpg)`
                 bg_random0.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random10.style.display = "none"
                 random20.style.display = "none"
                 random30.style.display = "none"
@@ -1433,6 +1729,15 @@ for (let i = 0; i < players; i++) {
             random20.addEventListener("click", () => {
                 GK.style.backgroundImage = `url(../images/${click_2}.jpg)`
                 bg_random0.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random10.style.display = "none"
                 random20.style.display = "none"
                 random30.style.display = "none"
@@ -1443,6 +1748,15 @@ for (let i = 0; i < players; i++) {
             random30.addEventListener("click", () => {
                 GK.style.backgroundImage = `url(../images/${click_3}.jpg)`
                 bg_random0.style.display = "none"
+                if (i == 0) {
+                    Player1lst.push(click_1)
+                } else if (i == 1) {
+                    Player2lst.push(click_1)
+                } else if (i == 2) {
+                    Player3lst.push(click_1)
+                } else if (i == 3) {
+                    Player4lst.push(click_1)
+                }
                 random10.style.display = "none"
                 random20.style.display = "none"
                 random30.style.display = "none"
@@ -1454,7 +1768,7 @@ for (let i = 0; i < players; i++) {
 
     sub1.addEventListener("click", () => {
         if (i1 == players && i2 == players && i3 == players && i4 == players && i5 == players && i6 == players && i7 == players && i8 == players && i9 == players && i10 == players && i11 == players) {
-            if(i12 == 0){
+            if (i12 == 0) {
                 SUB_PLAYER = [...CFlst, ...CBlst, ...GKlst, ...LWlst, ...CMlst, ...RBlst, ...RWlst, ...LBlst]
             }
             if (i12 < players) {
@@ -1506,6 +1820,15 @@ for (let i = 0; i < players; i++) {
                 random111.addEventListener("click", () => {
                     sub1.style.backgroundImage = `url(../images/${click_1}.jpg)`
                     bg_random11.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random111.style.display = "none"
                     random211.style.display = "none"
                     random311.style.display = "none"
@@ -1515,6 +1838,15 @@ for (let i = 0; i < players; i++) {
                 random211.addEventListener("click", () => {
                     sub1.style.backgroundImage = `url(../images/${click_2}.jpg)`
                     bg_random11.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random111.style.display = "none"
                     random211.style.display = "none"
                     random311.style.display = "none"
@@ -1525,6 +1857,15 @@ for (let i = 0; i < players; i++) {
                 random311.addEventListener("click", () => {
                     sub1.style.backgroundImage = `url(../images/${click_3}.jpg)`
                     bg_random11.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random111.style.display = "none"
                     random211.style.display = "none"
                     random311.style.display = "none"
@@ -1587,6 +1928,15 @@ for (let i = 0; i < players; i++) {
                 random112.addEventListener("click", () => {
                     sub2.style.backgroundImage = `url(../images/${click_1}.jpg)`
                     bg_random12.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random112.style.display = "none"
                     random212.style.display = "none"
                     random312.style.display = "none"
@@ -1596,6 +1946,15 @@ for (let i = 0; i < players; i++) {
                 random212.addEventListener("click", () => {
                     sub2.style.backgroundImage = `url(../images/${click_2}.jpg)`
                     bg_random12.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random112.style.display = "none"
                     random212.style.display = "none"
                     random312.style.display = "none"
@@ -1606,6 +1965,15 @@ for (let i = 0; i < players; i++) {
                 random312.addEventListener("click", () => {
                     sub2.style.backgroundImage = `url(../images/${click_3}.jpg)`
                     bg_random12.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random112.style.display = "none"
                     random212.style.display = "none"
                     random312.style.display = "none"
@@ -1668,6 +2036,15 @@ for (let i = 0; i < players; i++) {
                 random113.addEventListener("click", () => {
                     sub3.style.backgroundImage = `url(../images/${click_1}.jpg)`
                     bg_random13.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random113.style.display = "none"
                     random213.style.display = "none"
                     random313.style.display = "none"
@@ -1677,6 +2054,15 @@ for (let i = 0; i < players; i++) {
                 random213.addEventListener("click", () => {
                     sub3.style.backgroundImage = `url(../images/${click_2}.jpg)`
                     bg_random13.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random113.style.display = "none"
                     random213.style.display = "none"
                     random313.style.display = "none"
@@ -1687,6 +2073,15 @@ for (let i = 0; i < players; i++) {
                 random313.addEventListener("click", () => {
                     sub3.style.backgroundImage = `url(../images/${click_3}.jpg)`
                     bg_random13.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random113.style.display = "none"
                     random213.style.display = "none"
                     random313.style.display = "none"
@@ -1749,6 +2144,15 @@ for (let i = 0; i < players; i++) {
                 random114.addEventListener("click", () => {
                     sub4.style.backgroundImage = `url(../images/${click_1}.jpg)`
                     bg_random14.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random114.style.display = "none"
                     random214.style.display = "none"
                     random314.style.display = "none"
@@ -1758,6 +2162,15 @@ for (let i = 0; i < players; i++) {
                 random214.addEventListener("click", () => {
                     sub4.style.backgroundImage = `url(../images/${click_2}.jpg)`
                     bg_random14.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random114.style.display = "none"
                     random214.style.display = "none"
                     random314.style.display = "none"
@@ -1768,6 +2181,15 @@ for (let i = 0; i < players; i++) {
                 random314.addEventListener("click", () => {
                     sub4.style.backgroundImage = `url(../images/${click_3}.jpg)`
                     bg_random14.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random114.style.display = "none"
                     random214.style.display = "none"
                     random314.style.display = "none"
@@ -2078,29 +2500,65 @@ for (let i = 0; i < players; i++) {
                     sub5.style.backgroundImage = `url(../images/${click_1}.jpg)`
                     bg_random15.style.display = "none"
                     random115.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random215.style.display = "none"
                     random315.style.display = "none"
                     sub5h1.textContent = ""
                     SUB_PLAYERMixed.push(click_2, click_3)
+                    if (i1 == players && i2 == players && i3 == players && i4 == players && i5 == players && i6 == players && i7 == players && i8 == players && i9 == players && i10 == players && i11 == players && i12 == players && i13 == players && i14 == players && i15 == players && i16 == players) {
+                        send_bt.style.display = "block"
+                    }
                 })
                 random215.addEventListener("click", () => {
                     sub5.style.backgroundImage = `url(../images/${click_2}.jpg)`
                     bg_random15.style.display = "none"
                     random115.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random215.style.display = "none"
                     random315.style.display = "none"
                     sub5h1.textContent = ""
                     SUB_PLAYERMixed.push(click_1, click_3)
+                    if (i1 == players && i2 == players && i3 == players && i4 == players && i5 == players && i6 == players && i7 == players && i8 == players && i9 == players && i10 == players && i11 == players && i12 == players && i13 == players && i14 == players && i15 == players && i16 == players) {
+                        send_bt.style.display = "block"
+                    }
 
                 })
                 random315.addEventListener("click", () => {
                     sub5.style.backgroundImage = `url(../images/${click_3}.jpg)`
                     bg_random15.style.display = "none"
                     random115.style.display = "none"
+                    if (i == 0) {
+                        Player1lst.push(click_1)
+                    } else if (i == 1) {
+                        Player2lst.push(click_1)
+                    } else if (i == 2) {
+                        Player3lst.push(click_1)
+                    } else if (i == 3) {
+                        Player4lst.push(click_1)
+                    }
                     random215.style.display = "none"
                     random315.style.display = "none"
                     sub5h1.textContent = ""
                     SUB_PLAYERMixed.push(click_2, click_1)
+                    if (i1 == players && i2 == players && i3 == players && i4 == players && i5 == players && i6 == players && i7 == players && i8 == players && i9 == players && i10 == players && i11 == players && i12 == players && i13 == players && i14 == players && i15 == players && i16 == players) {
+                        send_bt.style.display = "block"
+                    }
                 })
             }
         }
@@ -2110,20 +2568,65 @@ for (let i = 0; i < players; i++) {
 }
 
 
-// saveToPDF.addEventListener("click", async () => {
-//     const element = document.getElementById("content");
-//     await html2canvas(body, {
-//         useCORS: true,
-//         allowTaint: true,
-//         scale: 2
-//       });
-//     const canvas = await html2canvas(body, { scale: 2 });
-//     const imgData = canvas.toDataURL("image/png");
-//     const { jsPDF } = window.jspdf;
+send_bt.addEventListener("click", () => {
+    load_btn.style.display = "block"
+    text_btn.style.display = "none"
+    if (players == 2) {
+        console.log(Player1lst)
+        console.log(Player2lst)
+        fetch("https://6b323ae500e8d9460310a6d6.mockapi.io/Players", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                player1: Player1lst,
+                player2: Player2lst
+            }),
 
-//     const pdf = new jsPDF("p", "mm", "a4");
-//     const width = pdf.internal.pageSize.getWidth();
-//     const height = (canvas.height * width) / canvas.width;
-//     pdf.addImage(imgData, "PNG", 0, 0, width, height);
-//     pdf.save("page.pdf");
-// });
+        })
+            .then((res) => res.json())
+            .then((data) => {
+                load_btn.style.display = "none"
+                text_btn.style.display = "block"
+                text_btn.textContent = "✔Successfully✔"
+                send_bt.disabled = true
+                send_bt.style.opacity = "0.7"
+            });
+
+    } else if (players == 3) {
+        console.log(Player1lst)
+        console.log(Player2lst)
+        console.log(Player3lst)
+        fetch("https://6b323ae500e8d9460310a6d6.mockapi.io/Players", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                player1: Player1lst,
+                player2: Player2lst,
+                player3: Player3lst,
+            }),
+
+        })
+            .then((res) => res.json())
+            .then((data) => console.log("Created:", data));
+
+    } else if (players == 4) {
+        console.log(Player1lst)
+        console.log(Player2lst)
+        console.log(Player3lst)
+        console.log(Player4lst)
+        fetch("https://6b323ae500e8d9460310a6d6.mockapi.io/Players", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                player1: Player1lst,
+                player2: Player2lst,
+                player3: Player3lst,
+                player4: Player4lst,
+            }),
+
+        })
+            .then((res) => res.json())
+            .then((data) => console.log("Created:", data));
+
+    }
+})
