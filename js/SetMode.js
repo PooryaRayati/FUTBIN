@@ -22,7 +22,21 @@ btnSubmit.addEventListener("click",(e)=>{
         localStorage.setItem("player2",P2_inp.value)
         localStorage.setItem("player_num",num)
         localStorage.setItem("game_mode","Random")
-        console.log("oo")
+        window.location.href = "../pages/Random.html"
+    }else if(P1_inp.value != 0 & P2_inp.value != 0 & P3_inp.value != 0 & num == 3){
+        localStorage.setItem("player1",P1_inp.value)
+        localStorage.setItem("player2",P2_inp.value)
+        localStorage.setItem("player3",P3_inp.value)
+        localStorage.setItem("player_num",num)
+        localStorage.setItem("game_mode","Random")
+        window.location.href = "../pages/Random.html"
+    }else if(P1_inp.value != 0 & P2_inp.value != 0 & P3_inp.value != 0 & P4_inp.value != 0 & num == 3){
+        localStorage.setItem("player1",P1_inp.value)
+        localStorage.setItem("player2",P2_inp.value)
+        localStorage.setItem("player3",P3_inp.value)
+        localStorage.setItem("player4",P4_inp.value)
+        localStorage.setItem("player_num",num)
+        localStorage.setItem("game_mode","Random")
         window.location.href = "../pages/Random.html"
     }
 })
