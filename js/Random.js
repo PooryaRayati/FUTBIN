@@ -101,17 +101,17 @@ playRandom();
 
 
 
-const CFlst = ["Haaland", "Lookman", "Mbappe", "Ronaldo", "Sorloth", "Alvarez", "Cavani", "Felix", "Grizman", "Havertz", "Ibmobille", "Jessus", "Kane", "Lewandowski", "Nunes", "Guirassy", "Suarez", "Taremi", "Isack", "Benzema", "Jackson", "Osimhen", "Gakpo", "Lukaku", "Retegui", "Icardi", "Martinez", "Hojland", "Torres", "Dovbyk", "Firmino", "Gyokeresh", "Solanke", "Watkins", "Mitrovic", "Dzeko", "Depy", "Schik", "Turam", "Ekitike", "Vardi", "Pedro"]
+const CFlst = ["Haaland", "Lookman", "Mbappe", "Ronaldo", "Sorloth", "Alvarez", "Cavani", "Felix", "Grizman", "Havertz", "Ibmobille", "Jessus", "Kane","Oyarzabal","Kean", "Lewandowski", "Nunes", "Guirassy", "Suarez", "Taremi", "Isack", "Benzema", "Jackson", "Osimhen", "Gakpo","Wood", "Lukaku", "Retegui", "Icardi", "Martinez", "Hojland", "Torres", "Dovbyk", "Firmino", "Gyokeresh", "Solanke", "Watkins", "Mitrovic", "Dzeko", "Depy", "Schik", "Turam", "Ekitike", "Vardi", "Pedro"]
 const RWlst = ["Kubo", "Antony", "Asensio", "Sancho", "Yamal", "Rodrygo", "Salah", "Messi", "Foden", "Dybala", "Dembele", "Chiesa", "Saka", "Genabry", "Elanga", "Greenwood", "Olise", "Dimaria", "Mahrez", "Cherki", "Doue", "Marmoosh", "Adeyemi", "Simone", "Barcola"]
 const LWlst = ["Coman", "Doku", "Fati", "Grilish", "LDias", "Leao", "Martinelli", "Nico", "Pulisic", "Raphiniha", "Rashford", "Saviniho", "Sane", "Son", "Vini", "Kvartskhelia", "Mane", "Gordon", "Baena", "Trossard"]
 
-const CMlst = ["Barella", "Nkuku", "BFernandes", "Brahim", "MorganRagers", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Debruyne", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer", "Rabiot", "Otavio", "Caicedo", "Pedri", "Reijnders", "Pellegrini", "Rice", "Rodri", "Silva", "Tchouameni", "Valverde", "zaire", "Zielinski", "Palhiniha", "Locateli", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Vitiniha", "Soboslize", "Maddison", "Wirtz", "Merino", "Tielemans", "Xhaka", "Ruiz", "Kante", "Guimaraes", "DouglasLuis", "RobenNeves", "Sovic", "Bellingham", "Fermin", "Garnacho", "Tonali", "Kulusevski", "Isco"]
+const CMlst = ["Barella", "Nkuku", "BFernandes", "Brahim", "MorganRagers", "Calhanoglu", "Camavinga", "Casado", "Casemiro", "Dejong", "Depaul", "EFernandez", "Gavi", "Guler", "Gundogan", "Debruyne", "Kimmich", "Koke", "Mkhitarian", "Modric", "Musiala", "Neves", "Odegaard", "Olmo", "Palmer", "Rabiot", "Otavio", "Caicedo", "Pedri", "Reijnders", "Pellegrini", "Rice", "Rodri", "Silva","Simons", "Tchouameni","LoCelso","Eze", "Valverde", "zaire", "Zielinski", "Palhiniha", "Locateli", "Minamino", "Mactominey", "Jorginio", "Kovachich", "Taliska", "Vitiniha", "Soboslize", "Maddison", "Wirtz", "Merino", "Tielemans", "Xhaka", "Ruiz", "Kante", "Guimaraes", "DouglasLuis", "RobenNeves", "Sovic", "Bellingham", "Fermin", "Garnacho", "Tonali", "Kulusevski", "Isco"]
 
 const RBlst = ["White", "Hakimi", "james", "Timber", "Arnold", "Pavard", "Walker", "Konde", "Carvajal", "DiLorenzo", "Dumfries"]
 
-const LBlst = ["Cancelo", "Balde", "Alba", "THernandez", "Davies", "Robertson", "Gaya", "Gvardiol", "Cucurella", "Mendes", "Mendi", "Martin"]
+const LBlst = ["Cancelo","Alaba", "Balde", "Alba", "THernandez", "Davies", "Robertson", "Gaya", "Gvardiol", "Cucurella", "Mendes", "Mendi", "Martin"]
 
-const CBlst = ["Akanji", "Mancini", "Araujo", "Deligt", "Gabriel", "Ake", "Stones", "Upamecano", "Vandijk", "IMartinez", "Saliba", "Rudiger", "Otamendy", "Konsa", "SchlotterBeck", "Acerbi", "Lenormand", "Tah", "Pacho", "Militao", "Marquinhos", "Konate", "RDias", "Bastoni", "Kim", "Cubarsi", "Garcia", "Bremer", "LisandroMartinez", "DeVrij", "Gimenez"]
+const CBlst = ["Akanji", "Mancini","Huijsen", "Araujo", "Deligt", "Gabriel", "Ake", "Stones", "Upamecano", "Vandijk", "IMartinez", "Saliba", "Rudiger", "Otamendy", "Konsa", "SchlotterBeck", "Acerbi", "Lenormand", "Tah", "Pacho", "Militao", "Marquinhos", "Konate", "RDias", "Bastoni", "Kim", "Cubarsi", "Garcia", "Bremer", "LisandroMartinez", "DeVrij", "Gimenez"]
 
 const GKlst = ["Alisson", "Costa", "Kobel", "Donaroma", "Mamardashvili", "Ederson", "Emiliano", "Terestegen", "Oblack", "Courtois", "Szczesny", "Raya", "Maignan", "Neuer", "DeGea", "Pickford", "Summer", "UnaiSimon", "JoanGarcia"]
 
@@ -474,7 +474,7 @@ for (let i = 0; i < players; i++) {
     HEAD.style.marginBottom = "50px"
     HEAD.setAttribute("class", "head")
     const n = Math.floor(Math.random() * LogoT.length)
-    HEAD.style.backgroundImage = `url(../images/${LogoT[n]}.jpg)`
+    HEAD.style.backgroundImage = `url(../images/${LogoT[n]}.webp)`
     if(i == 0){
         Player1lst.push(LogoT[n])
     }else if(i == 1){
@@ -647,24 +647,24 @@ for (let i = 0; i < players; i++) {
             for (let j = 0; j <= 3; j++) {
                 let random_num = Math.floor(Math.random() * CFlst.length)
                 if (j == 1) {
-                    random1.style.backgroundImage = `url(../images/${CFlst[random_num]}.jpg)`
+                    random1.style.backgroundImage = `url(../images/${CFlst[random_num]}.webp)`
                     click_1 = CFlst[random_num]
                     click_1p = random_num
                     CFlst.splice(random_num, 1)
                 } else if (j == 2) {
-                    random2.style.backgroundImage = `url(../images/${CFlst[random_num]}.jpg)`
+                    random2.style.backgroundImage = `url(../images/${CFlst[random_num]}.webp)`
                     click_2 = CFlst[random_num]
                     click_2p = random_num
                     CFlst.splice(random_num, 1)
                 } else if (j == 3) {
-                    random3.style.backgroundImage = `url(../images/${CFlst[random_num]}.jpg)`
+                    random3.style.backgroundImage = `url(../images/${CFlst[random_num]}.webp)`
                     click_3 = CFlst[random_num]
                     click_3p = random_num
                     CFlst.splice(random_num, 1)
                 }
             }
             random1.addEventListener("click", () => {
-                CF.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                CF.style.backgroundImage = `url(../images/${click_1}.webp)`
                 save_teamsheet.push(click_1)
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -683,7 +683,7 @@ for (let i = 0; i < players; i++) {
                 CFlst.push(click_2, click_3)
             })
             random2.addEventListener("click", () => {
-                CF.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                CF.style.backgroundImage = `url(../images/${click_2}.webp)`
                 save_teamsheet.push(click_2)
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -703,7 +703,7 @@ for (let i = 0; i < players; i++) {
 
             })
             random3.addEventListener("click", () => {
-                CF.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                CF.style.backgroundImage = `url(../images/${click_3}.webp)`
                 save_teamsheet.push(click_3)
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -752,24 +752,24 @@ for (let i = 0; i < players; i++) {
             for (let j = 0; j <= 3; j++) {
                 let random_num = Math.floor(Math.random() * RWlst.length)
                 if (j == 1) {
-                    random11.style.backgroundImage = `url(../images/${RWlst[random_num]}.jpg)`
+                    random11.style.backgroundImage = `url(../images/${RWlst[random_num]}.webp)`
                     click_1 = RWlst[random_num]
                     click_1p = random_num
                     RWlst.splice(random_num, 1)
                 } else if (j == 2) {
-                    random21.style.backgroundImage = `url(../images/${RWlst[random_num]}.jpg)`
+                    random21.style.backgroundImage = `url(../images/${RWlst[random_num]}.webp)`
                     click_2 = RWlst[random_num]
                     click_2p = random_num
                     RWlst.splice(random_num, 1)
                 } else if (j == 3) {
-                    random31.style.backgroundImage = `url(../images/${RWlst[random_num]}.jpg)`
+                    random31.style.backgroundImage = `url(../images/${RWlst[random_num]}.webp)`
                     click_3 = RWlst[random_num]
                     click_3p = random_num
                     RWlst.splice(random_num, 1)
                 }
             }
             random11.addEventListener("click", () => {
-                RW.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                RW.style.backgroundImage = `url(../images/${click_1}.webp)`
                 bg_random1.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -787,7 +787,7 @@ for (let i = 0; i < players; i++) {
                 RWlst.push(click_2, click_3)
             })
             random21.addEventListener("click", () => {
-                RW.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                RW.style.backgroundImage = `url(../images/${click_2}.webp)`
                 bg_random1.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -807,7 +807,7 @@ for (let i = 0; i < players; i++) {
 
             })
             random31.addEventListener("click", () => {
-                RW.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                RW.style.backgroundImage = `url(../images/${click_3}.webp)`
                 bg_random1.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -856,24 +856,24 @@ for (let i = 0; i < players; i++) {
             for (let j = 0; j <= 3; j++) {
                 let random_num = Math.floor(Math.random() * LWlst.length)
                 if (j == 1) {
-                    random12.style.backgroundImage = `url(../images/${LWlst[random_num]}.jpg)`
+                    random12.style.backgroundImage = `url(../images/${LWlst[random_num]}.webp)`
                     click_1 = LWlst[random_num]
                     click_1p = random_num
                     LWlst.splice(random_num, 1)
                 } else if (j == 2) {
-                    random22.style.backgroundImage = `url(../images/${LWlst[random_num]}.jpg)`
+                    random22.style.backgroundImage = `url(../images/${LWlst[random_num]}.webp)`
                     click_2 = LWlst[random_num]
                     click_2p = random_num
                     LWlst.splice(random_num, 1)
                 } else if (j == 3) {
-                    random32.style.backgroundImage = `url(../images/${LWlst[random_num]}.jpg)`
+                    random32.style.backgroundImage = `url(../images/${LWlst[random_num]}.webp)`
                     click_3 = LWlst[random_num]
                     click_3p = random_num
                     LWlst.splice(random_num, 1)
                 }
             }
             random12.addEventListener("click", () => {
-                LW.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                LW.style.backgroundImage = `url(../images/${click_1}.webp)`
                 bg_random2.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -891,7 +891,7 @@ for (let i = 0; i < players; i++) {
                 LWlst.push(click_2, click_3)
             })
             random22.addEventListener("click", () => {
-                LW.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                LW.style.backgroundImage = `url(../images/${click_2}.webp)`
                 bg_random2.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -910,7 +910,7 @@ for (let i = 0; i < players; i++) {
 
             })
             random32.addEventListener("click", () => {
-                LW.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                LW.style.backgroundImage = `url(../images/${click_3}.webp)`
                 bg_random2.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -959,24 +959,24 @@ for (let i = 0; i < players; i++) {
             for (let j = 0; j <= 3; j++) {
                 let random_num = Math.floor(Math.random() * CMlst.length)
                 if (j == 1) {
-                    random13.style.backgroundImage = `url(../images/${CMlst[random_num]}.jpg)`
+                    random13.style.backgroundImage = `url(../images/${CMlst[random_num]}.webp)`
                     click_1 = CMlst[random_num]
                     click_1p = random_num
                     CMlst.splice(random_num, 1)
                 } else if (j == 2) {
-                    random23.style.backgroundImage = `url(../images/${CMlst[random_num]}.jpg)`
+                    random23.style.backgroundImage = `url(../images/${CMlst[random_num]}.webp)`
                     click_2 = CMlst[random_num]
                     click_2p = random_num
                     CMlst.splice(random_num, 1)
                 } else if (j == 3) {
-                    random33.style.backgroundImage = `url(../images/${CMlst[random_num]}.jpg)`
+                    random33.style.backgroundImage = `url(../images/${CMlst[random_num]}.webp)`
                     click_3 = CMlst[random_num]
                     click_3p = random_num
                     CMlst.splice(random_num, 1)
                 }
             }
             random13.addEventListener("click", () => {
-                CM1.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                CM1.style.backgroundImage = `url(../images/${click_1}.webp)`
                 bg_random3.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -994,7 +994,7 @@ for (let i = 0; i < players; i++) {
                 CMlst.push(click_2, click_3)
             })
             random23.addEventListener("click", () => {
-                CM1.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                CM1.style.backgroundImage = `url(../images/${click_2}.webp)`
                 bg_random3.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1013,7 +1013,7 @@ for (let i = 0; i < players; i++) {
 
             })
             random33.addEventListener("click", () => {
-                CM1.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                CM1.style.backgroundImage = `url(../images/${click_3}.webp)`
                 bg_random3.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1062,24 +1062,24 @@ for (let i = 0; i < players; i++) {
             for (let j = 0; j <= 3; j++) {
                 let random_num = Math.floor(Math.random() * CMlst.length)
                 if (j == 1) {
-                    random14.style.backgroundImage = `url(../images/${CMlst[random_num]}.jpg)`
+                    random14.style.backgroundImage = `url(../images/${CMlst[random_num]}.webp)`
                     click_1 = CMlst[random_num]
                     click_1p = random_num
                     CMlst.splice(random_num, 1)
                 } else if (j == 2) {
-                    random24.style.backgroundImage = `url(../images/${CMlst[random_num]}.jpg)`
+                    random24.style.backgroundImage = `url(../images/${CMlst[random_num]}.webp)`
                     click_2 = CMlst[random_num]
                     click_2p = random_num
                     CMlst.splice(random_num, 1)
                 } else if (j == 3) {
-                    random34.style.backgroundImage = `url(../images/${CMlst[random_num]}.jpg)`
+                    random34.style.backgroundImage = `url(../images/${CMlst[random_num]}.webp)`
                     click_3 = CMlst[random_num]
                     click_3p = random_num
                     CMlst.splice(random_num, 1)
                 }
             }
             random14.addEventListener("click", () => {
-                CMA.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                CMA.style.backgroundImage = `url(../images/${click_1}.webp)`
                 bg_random4.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1097,7 +1097,7 @@ for (let i = 0; i < players; i++) {
                 CMlst.push(click_2, click_3)
             })
             random24.addEventListener("click", () => {
-                CMA.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                CMA.style.backgroundImage = `url(../images/${click_2}.webp)`
                 bg_random4.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1116,7 +1116,7 @@ for (let i = 0; i < players; i++) {
 
             })
             random34.addEventListener("click", () => {
-                CMA.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                CMA.style.backgroundImage = `url(../images/${click_3}.webp)`
                 bg_random4.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1165,24 +1165,24 @@ for (let i = 0; i < players; i++) {
             for (let j = 0; j <= 3; j++) {
                 let random_num = Math.floor(Math.random() * CMlst.length)
                 if (j == 1) {
-                    random15.style.backgroundImage = `url(../images/${CMlst[random_num]}.jpg)`
+                    random15.style.backgroundImage = `url(../images/${CMlst[random_num]}.webp)`
                     click_1 = CMlst[random_num]
                     click_1p = random_num
                     CMlst.splice(random_num, 1)
                 } else if (j == 2) {
-                    random25.style.backgroundImage = `url(../images/${CMlst[random_num]}.jpg)`
+                    random25.style.backgroundImage = `url(../images/${CMlst[random_num]}.webp)`
                     click_2 = CMlst[random_num]
                     click_2p = random_num
                     CMlst.splice(random_num, 1)
                 } else if (j == 3) {
-                    random35.style.backgroundImage = `url(../images/${CMlst[random_num]}.jpg)`
+                    random35.style.backgroundImage = `url(../images/${CMlst[random_num]}.webp)`
                     click_3 = CMlst[random_num]
                     click_3p = random_num
                     CMlst.splice(random_num, 1)
                 }
             }
             random15.addEventListener("click", () => {
-                CM2.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                CM2.style.backgroundImage = `url(../images/${click_1}.webp)`
                 bg_random5.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1200,7 +1200,7 @@ for (let i = 0; i < players; i++) {
                 CMlst.push(click_2, click_3)
             })
             random25.addEventListener("click", () => {
-                CM2.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                CM2.style.backgroundImage = `url(../images/${click_2}.webp)`
                 bg_random5.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1220,7 +1220,7 @@ for (let i = 0; i < players; i++) {
 
             })
             random35.addEventListener("click", () => {
-                CM2.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                CM2.style.backgroundImage = `url(../images/${click_3}.webp)`
                 bg_random5.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1269,19 +1269,19 @@ for (let i = 0; i < players; i++) {
             for (let j = 0; j <= 3; j++) {
                 let random_num = Math.floor(Math.random() * RBlst.length)
                 if (j == 1) {
-                    random16.style.backgroundImage = `url(../images/${RBlst[random_num]}.jpg)`
+                    random16.style.backgroundImage = `url(../images/${RBlst[random_num]}.webp)`
                     click_1 = RBlst[random_num]
                     click_1p = random_num
 
                     RBlst.splice(random_num, 1)
                 } else if (j == 2) {
-                    random26.style.backgroundImage = `url(../images/${RBlst[random_num]}.jpg)`
+                    random26.style.backgroundImage = `url(../images/${RBlst[random_num]}.webp)`
                     click_2 = RBlst[random_num]
 
                     click_2p = random_num
                     RBlst.splice(random_num, 1)
                 } else if (j == 3) {
-                    random36.style.backgroundImage = `url(../images/${RBlst[random_num]}.jpg)`
+                    random36.style.backgroundImage = `url(../images/${RBlst[random_num]}.webp)`
                     click_3 = RBlst[random_num]
 
                     click_3p = random_num
@@ -1289,7 +1289,7 @@ for (let i = 0; i < players; i++) {
                 }
             }
             random16.addEventListener("click", () => {
-                RB.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                RB.style.backgroundImage = `url(../images/${click_1}.webp)`
                 bg_random6.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1307,7 +1307,7 @@ for (let i = 0; i < players; i++) {
                 RBlst.push(click_2, click_3)
             })
             random26.addEventListener("click", () => {
-                RB.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                RB.style.backgroundImage = `url(../images/${click_2}.webp)`
                 bg_random6.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1326,7 +1326,7 @@ for (let i = 0; i < players; i++) {
 
             })
             random36.addEventListener("click", () => {
-                RB.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                RB.style.backgroundImage = `url(../images/${click_3}.webp)`
                 bg_random6.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1374,19 +1374,19 @@ for (let i = 0; i < players; i++) {
             for (let j = 0; j <= 3; j++) {
                 let random_num = Math.floor(Math.random() * LBlst.length)
                 if (j == 1) {
-                    random17.style.backgroundImage = `url(../images/${LBlst[random_num]}.jpg)`
+                    random17.style.backgroundImage = `url(../images/${LBlst[random_num]}.webp)`
                     click_1 = LBlst[random_num]
                     click_1p = random_num
 
                     LBlst.splice(random_num, 1)
                 } else if (j == 2) {
-                    random27.style.backgroundImage = `url(../images/${LBlst[random_num]}.jpg)`
+                    random27.style.backgroundImage = `url(../images/${LBlst[random_num]}.webp)`
                     click_2 = LBlst[random_num]
 
                     click_2p = random_num
                     LBlst.splice(random_num, 1)
                 } else if (j == 3) {
-                    random37.style.backgroundImage = `url(../images/${LBlst[random_num]}.jpg)`
+                    random37.style.backgroundImage = `url(../images/${LBlst[random_num]}.webp)`
                     click_3 = LBlst[random_num]
 
                     click_3p = random_num
@@ -1394,7 +1394,7 @@ for (let i = 0; i < players; i++) {
                 }
             }
             random17.addEventListener("click", () => {
-                LB.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                LB.style.backgroundImage = `url(../images/${click_1}.webp)`
                 bg_random7.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1412,7 +1412,7 @@ for (let i = 0; i < players; i++) {
                 LBlst.push(click_2, click_3)
             })
             random27.addEventListener("click", () => {
-                LB.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                LB.style.backgroundImage = `url(../images/${click_2}.webp)`
                 bg_random7.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1431,7 +1431,7 @@ for (let i = 0; i < players; i++) {
 
             })
             random37.addEventListener("click", () => {
-                LB.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                LB.style.backgroundImage = `url(../images/${click_3}.webp)`
                 bg_random7.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1479,19 +1479,19 @@ for (let i = 0; i < players; i++) {
             for (let j = 0; j <= 3; j++) {
                 let random_num = Math.floor(Math.random() * CBlst.length)
                 if (j == 1) {
-                    random18.style.backgroundImage = `url(../images/${CBlst[random_num]}.jpg)`
+                    random18.style.backgroundImage = `url(../images/${CBlst[random_num]}.webp)`
                     click_1 = CBlst[random_num]
                     click_1p = random_num
 
                     CBlst.splice(random_num, 1)
                 } else if (j == 2) {
-                    random28.style.backgroundImage = `url(../images/${CBlst[random_num]}.jpg)`
+                    random28.style.backgroundImage = `url(../images/${CBlst[random_num]}.webp)`
                     click_2 = CBlst[random_num]
 
                     click_2p = random_num
                     CBlst.splice(random_num, 1)
                 } else if (j == 3) {
-                    random38.style.backgroundImage = `url(../images/${CBlst[random_num]}.jpg)`
+                    random38.style.backgroundImage = `url(../images/${CBlst[random_num]}.webp)`
                     click_3 = CBlst[random_num]
 
                     click_3p = random_num
@@ -1499,7 +1499,7 @@ for (let i = 0; i < players; i++) {
                 }
             }
             random18.addEventListener("click", () => {
-                CB1.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                CB1.style.backgroundImage = `url(../images/${click_1}.webp)`
                 bg_random8.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1517,7 +1517,7 @@ for (let i = 0; i < players; i++) {
                 CBlst.push(click_2, click_3)
             })
             random28.addEventListener("click", () => {
-                CB1.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                CB1.style.backgroundImage = `url(../images/${click_2}.webp)`
                 bg_random8.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1536,7 +1536,7 @@ for (let i = 0; i < players; i++) {
 
             })
             random38.addEventListener("click", () => {
-                CB1.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                CB1.style.backgroundImage = `url(../images/${click_3}.webp)`
                 bg_random8.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1584,19 +1584,19 @@ for (let i = 0; i < players; i++) {
             for (let j = 0; j <= 3; j++) {
                 let random_num = Math.floor(Math.random() * CBlst.length)
                 if (j == 1) {
-                    random19.style.backgroundImage = `url(../images/${CBlst[random_num]}.jpg)`
+                    random19.style.backgroundImage = `url(../images/${CBlst[random_num]}.webp)`
                     click_1 = CBlst[random_num]
                     click_1p = random_num
 
                     CBlst.splice(random_num, 1)
                 } else if (j == 2) {
-                    random29.style.backgroundImage = `url(../images/${CBlst[random_num]}.jpg)`
+                    random29.style.backgroundImage = `url(../images/${CBlst[random_num]}.webp)`
                     click_2 = CBlst[random_num]
 
                     click_2p = random_num
                     CBlst.splice(random_num, 1)
                 } else if (j == 3) {
-                    random39.style.backgroundImage = `url(../images/${CBlst[random_num]}.jpg)`
+                    random39.style.backgroundImage = `url(../images/${CBlst[random_num]}.webp)`
                     click_3 = CBlst[random_num]
 
                     click_3p = random_num
@@ -1604,7 +1604,7 @@ for (let i = 0; i < players; i++) {
                 }
             }
             random19.addEventListener("click", () => {
-                CB2.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                CB2.style.backgroundImage = `url(../images/${click_1}.webp)`
                 bg_random9.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1622,7 +1622,7 @@ for (let i = 0; i < players; i++) {
                 CBlst.push(click_2, click_3)
             })
             random29.addEventListener("click", () => {
-                CB2.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                CB2.style.backgroundImage = `url(../images/${click_2}.webp)`
                 bg_random9.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1641,7 +1641,7 @@ for (let i = 0; i < players; i++) {
 
             })
             random39.addEventListener("click", () => {
-                CB2.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                CB2.style.backgroundImage = `url(../images/${click_3}.webp)`
                 bg_random9.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1689,19 +1689,19 @@ for (let i = 0; i < players; i++) {
             for (let j = 0; j <= 3; j++) {
                 let random_num = Math.floor(Math.random() * GKlst.length)
                 if (j == 1) {
-                    random10.style.backgroundImage = `url(../images/${GKlst[random_num]}.jpg)`
+                    random10.style.backgroundImage = `url(../images/${GKlst[random_num]}.webp)`
                     click_1 = GKlst[random_num]
                     click_1p = random_num
 
                     GKlst.splice(random_num, 1)
                 } else if (j == 2) {
-                    random20.style.backgroundImage = `url(../images/${GKlst[random_num]}.jpg)`
+                    random20.style.backgroundImage = `url(../images/${GKlst[random_num]}.webp)`
                     click_2 = GKlst[random_num]
 
                     click_2p = random_num
                     GKlst.splice(random_num, 1)
                 } else if (j == 3) {
-                    random30.style.backgroundImage = `url(../images/${GKlst[random_num]}.jpg)`
+                    random30.style.backgroundImage = `url(../images/${GKlst[random_num]}.webp)`
                     click_3 = GKlst[random_num]
 
                     click_3p = random_num
@@ -1709,7 +1709,7 @@ for (let i = 0; i < players; i++) {
                 }
             }
             random10.addEventListener("click", () => {
-                GK.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                GK.style.backgroundImage = `url(../images/${click_1}.webp)`
                 bg_random0.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1727,7 +1727,7 @@ for (let i = 0; i < players; i++) {
                 GKlst.push(click_2, click_3)
             })
             random20.addEventListener("click", () => {
-                GK.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                GK.style.backgroundImage = `url(../images/${click_2}.webp)`
                 bg_random0.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1746,7 +1746,7 @@ for (let i = 0; i < players; i++) {
 
             })
             random30.addEventListener("click", () => {
-                GK.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                GK.style.backgroundImage = `url(../images/${click_3}.webp)`
                 bg_random0.style.display = "none"
                 if (i == 0) {
                     Player1lst.push(click_1)
@@ -1798,19 +1798,19 @@ for (let i = 0; i < players; i++) {
                 for (let j = 0; j <= 3; j++) {
                     let random_num = Math.floor(Math.random() * SUB_PLAYER.length)
                     if (j == 1) {
-                        random111.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random111.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_1 = SUB_PLAYER[random_num]
                         click_1p = random_num
 
                         SUB_PLAYER.splice(random_num, 1)
                     } else if (j == 2) {
-                        random211.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random211.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_2 = SUB_PLAYER[random_num]
 
                         click_2p = random_num
                         SUB_PLAYER.splice(random_num, 1)
                     } else if (j == 3) {
-                        random311.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random311.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_3 = SUB_PLAYER[random_num]
 
                         click_3p = random_num
@@ -1818,7 +1818,7 @@ for (let i = 0; i < players; i++) {
                     }
                 }
                 random111.addEventListener("click", () => {
-                    sub1.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                    sub1.style.backgroundImage = `url(../images/${click_1}.webp)`
                     bg_random11.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -1836,7 +1836,7 @@ for (let i = 0; i < players; i++) {
                     SUB_PLAYER.push(click_2, click_3)
                 })
                 random211.addEventListener("click", () => {
-                    sub1.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                    sub1.style.backgroundImage = `url(../images/${click_2}.webp)`
                     bg_random11.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -1855,7 +1855,7 @@ for (let i = 0; i < players; i++) {
 
                 })
                 random311.addEventListener("click", () => {
-                    sub1.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                    sub1.style.backgroundImage = `url(../images/${click_3}.webp)`
                     bg_random11.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -1906,19 +1906,19 @@ for (let i = 0; i < players; i++) {
                 for (let j = 0; j <= 3; j++) {
                     let random_num = Math.floor(Math.random() * SUB_PLAYER.length)
                     if (j == 1) {
-                        random112.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random112.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_1 = SUB_PLAYER[random_num]
                         click_1p = random_num
 
                         SUB_PLAYER.splice(random_num, 1)
                     } else if (j == 2) {
-                        random212.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random212.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_2 = SUB_PLAYER[random_num]
 
                         click_2p = random_num
                         SUB_PLAYER.splice(random_num, 1)
                     } else if (j == 3) {
-                        random312.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random312.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_3 = SUB_PLAYER[random_num]
 
                         click_3p = random_num
@@ -1926,7 +1926,7 @@ for (let i = 0; i < players; i++) {
                     }
                 }
                 random112.addEventListener("click", () => {
-                    sub2.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                    sub2.style.backgroundImage = `url(../images/${click_1}.webp)`
                     bg_random12.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -1944,7 +1944,7 @@ for (let i = 0; i < players; i++) {
                     SUB_PLAYER.push(click_2, click_3)
                 })
                 random212.addEventListener("click", () => {
-                    sub2.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                    sub2.style.backgroundImage = `url(../images/${click_2}.webp)`
                     bg_random12.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -1963,7 +1963,7 @@ for (let i = 0; i < players; i++) {
 
                 })
                 random312.addEventListener("click", () => {
-                    sub2.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                    sub2.style.backgroundImage = `url(../images/${click_3}.webp)`
                     bg_random12.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -2014,19 +2014,19 @@ for (let i = 0; i < players; i++) {
                 for (let j = 0; j <= 3; j++) {
                     let random_num = Math.floor(Math.random() * SUB_PLAYER.length)
                     if (j == 1) {
-                        random113.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random113.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_1 = SUB_PLAYER[random_num]
                         click_1p = random_num
 
                         SUB_PLAYER.splice(random_num, 1)
                     } else if (j == 2) {
-                        random213.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random213.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_2 = SUB_PLAYER[random_num]
 
                         click_2p = random_num
                         SUB_PLAYER.splice(random_num, 1)
                     } else if (j == 3) {
-                        random313.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random313.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_3 = SUB_PLAYER[random_num]
 
                         click_3p = random_num
@@ -2034,7 +2034,7 @@ for (let i = 0; i < players; i++) {
                     }
                 }
                 random113.addEventListener("click", () => {
-                    sub3.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                    sub3.style.backgroundImage = `url(../images/${click_1}.webp)`
                     bg_random13.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -2052,7 +2052,7 @@ for (let i = 0; i < players; i++) {
                     SUB_PLAYER.push(click_2, click_3)
                 })
                 random213.addEventListener("click", () => {
-                    sub3.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                    sub3.style.backgroundImage = `url(../images/${click_2}.webp)`
                     bg_random13.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -2071,7 +2071,7 @@ for (let i = 0; i < players; i++) {
 
                 })
                 random313.addEventListener("click", () => {
-                    sub3.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                    sub3.style.backgroundImage = `url(../images/${click_3}.webp)`
                     bg_random13.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -2122,19 +2122,19 @@ for (let i = 0; i < players; i++) {
                 for (let j = 0; j <= 3; j++) {
                     let random_num = Math.floor(Math.random() * SUB_PLAYER.length)
                     if (j == 1) {
-                        random114.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random114.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_1 = SUB_PLAYER[random_num]
                         click_1p = random_num
 
                         SUB_PLAYER.splice(random_num, 1)
                     } else if (j == 2) {
-                        random214.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random214.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_2 = SUB_PLAYER[random_num]
 
                         click_2p = random_num
                         SUB_PLAYER.splice(random_num, 1)
                     } else if (j == 3) {
-                        random314.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.jpg)`
+                        random314.style.backgroundImage = `url(../images/${SUB_PLAYER[random_num]}.webp)`
                         click_3 = SUB_PLAYER[random_num]
 
                         click_3p = random_num
@@ -2142,7 +2142,7 @@ for (let i = 0; i < players; i++) {
                     }
                 }
                 random114.addEventListener("click", () => {
-                    sub4.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                    sub4.style.backgroundImage = `url(../images/${click_1}.webp)`
                     bg_random14.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -2160,7 +2160,7 @@ for (let i = 0; i < players; i++) {
                     SUB_PLAYER.push(click_2, click_3)
                 })
                 random214.addEventListener("click", () => {
-                    sub4.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                    sub4.style.backgroundImage = `url(../images/${click_2}.webp)`
                     bg_random14.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -2179,7 +2179,7 @@ for (let i = 0; i < players; i++) {
 
                 })
                 random314.addEventListener("click", () => {
-                    sub4.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                    sub4.style.backgroundImage = `url(../images/${click_3}.webp)`
                     bg_random14.style.display = "none"
                     if (i == 0) {
                         Player1lst.push(click_1)
@@ -2477,19 +2477,19 @@ for (let i = 0; i < players; i++) {
                 for (let j = 0; j <= 3; j++) {
                     let random_num = Math.floor(Math.random() * SUB_PLAYERMixed.length)
                     if (j == 1) {
-                        random115.style.backgroundImage = `url(../images/${SUB_PLAYERMixed[random_num]}.jpg)`
+                        random115.style.backgroundImage = `url(../images/${SUB_PLAYERMixed[random_num]}.webp)`
                         click_1 = SUB_PLAYERMixed[random_num]
                         click_1p = random_num
 
                         SUB_PLAYERMixed.splice(random_num, 1)
                     } else if (j == 2) {
-                        random215.style.backgroundImage = `url(../images/${SUB_PLAYERMixed[random_num]}.jpg)`
+                        random215.style.backgroundImage = `url(../images/${SUB_PLAYERMixed[random_num]}.webp)`
                         click_2 = SUB_PLAYERMixed[random_num]
 
                         click_2p = random_num
                         SUB_PLAYERMixed.splice(random_num, 1)
                     } else if (j == 3) {
-                        random315.style.backgroundImage = `url(../images/${SUB_PLAYERMixed[random_num]}.jpg)`
+                        random315.style.backgroundImage = `url(../images/${SUB_PLAYERMixed[random_num]}.webp)`
                         click_3 = SUB_PLAYERMixed[random_num]
 
                         click_3p = random_num
@@ -2497,7 +2497,7 @@ for (let i = 0; i < players; i++) {
                     }
                 }
                 random115.addEventListener("click", () => {
-                    sub5.style.backgroundImage = `url(../images/${click_1}.jpg)`
+                    sub5.style.backgroundImage = `url(../images/${click_1}.webp)`
                     bg_random15.style.display = "none"
                     random115.style.display = "none"
                     if (i == 0) {
@@ -2518,7 +2518,7 @@ for (let i = 0; i < players; i++) {
                     }
                 })
                 random215.addEventListener("click", () => {
-                    sub5.style.backgroundImage = `url(../images/${click_2}.jpg)`
+                    sub5.style.backgroundImage = `url(../images/${click_2}.webp)`
                     bg_random15.style.display = "none"
                     random115.style.display = "none"
                     if (i == 0) {
@@ -2540,7 +2540,7 @@ for (let i = 0; i < players; i++) {
 
                 })
                 random315.addEventListener("click", () => {
-                    sub5.style.backgroundImage = `url(../images/${click_3}.jpg)`
+                    sub5.style.backgroundImage = `url(../images/${click_3}.webp)`
                     bg_random15.style.display = "none"
                     random115.style.display = "none"
                     if (i == 0) {

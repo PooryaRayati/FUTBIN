@@ -470,7 +470,7 @@ button {
 }
 
 .random_Counter {
-    background-image: url("../images/bg_box_img.jpg");
+    background-image: url("../images/bg_box_img.webp");
     background-position: center;
     background-size: cover;
     display: flex;
